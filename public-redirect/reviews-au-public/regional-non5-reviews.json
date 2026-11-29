@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-11-28T06:15:32+00:00",
+  "generated_at": "2026-11-29T06:18:07+00:00",
   "coverage": {
     "from": "2026-01-02",
     "through": "2026-11-28",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-11-27",
+    "latest_non5_review": "2026-11-28",
     "partial_period": "2026-11",
-    "source_checked_at": "2026-11-28T06:15:31Z"
+    "source_checked_at": "2026-11-29T06:18:07Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
