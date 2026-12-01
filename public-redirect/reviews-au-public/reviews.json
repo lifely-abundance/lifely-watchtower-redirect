@@ -5,7 +5,7 @@
     "label": "Australia only",
     "rule": "Includes only source-attributed Australian reviews. Unknown and non-Australian records are excluded."
   },
-  "last_updated": "2026-11-30T06:17:35Z",
+  "last_updated": "2026-12-01T06:01:36Z",
   "metric_definition": "Captured AU review history only. Scores are calculated from dated, source-attributed Australian reviews and are not global platform scores.",
   "sources": [
     {
@@ -15,18 +15,18 @@
       "label": "Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/lifely.com.au",
       "score": 4.02,
-      "total_reviews": 330,
+      "total_reviews": 331,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 330,
+      "history_records": 331,
       "history_first_review_at": "2026-03-30T03:09:17Z",
-      "history_last_review_at": "2026-11-29T09:15:39Z",
+      "history_last_review_at": "2026-12-01T03:05:33Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 330,
+      "region_records": 331,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -37,18 +37,18 @@
       "label": "Little Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/littlelifely.com",
       "score": 4.81,
-      "total_reviews": 247,
+      "total_reviews": 252,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 247,
+      "history_records": 252,
       "history_first_review_at": "2026-05-18T02:56:25Z",
-      "history_last_review_at": "2026-11-29T10:50:28Z",
+      "history_last_review_at": "2026-12-01T04:09:57Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 247,
+      "region_records": 252,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -128,12 +128,12 @@
         "brand": "Lifely",
         "platform": "Trustpilot",
         "label": "Lifely Trustpilot",
-        "records": 330,
+        "records": 331,
         "first_review_at": "2026-03-30T03:09:17Z",
-        "last_review_at": "2026-11-29T09:15:39Z",
+        "last_review_at": "2026-12-01T03:05:33Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 330,
+        "region_records": 331,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -3187,19 +3187,34 @@
           "start": "2026-11-30",
           "end": "2026-12-06",
           "is_partial": true,
-          "review_count": 0,
-          "average_score": null,
+          "review_count": 1,
+          "average_score": 5.0,
           "stars": {
             "1": 0,
             "2": 0,
             "3": 0,
             "4": 0,
-            "5": 0
+            "5": 1
           },
           "low_star_count": 0,
-          "positive_count": 0,
+          "positive_count": 1,
           "complaint_themes": [],
-          "positive_themes": []
+          "positive_themes": [
+            {
+              "theme": "service_recovery",
+              "label": "Helpful service / recovery",
+              "count": 1,
+              "share": 100.0,
+              "previous_count": 0,
+              "delta_vs_previous": 1,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-01T03:05:33Z",
+                "text": "Great customer service We have been looking for the right bed for our son and we found the Lifely bed which we all loved. We took advantage of the black Friday sales and ordered the one we wanted as it showed as in stock. After an issue at checkout when the discounts didn’t work, I emailed the cust…",
+                "url": "https://www.trustpilot.com/reviews/6b0e1d5ddc448ce4c597f193"
+              }
+            }
+          ]
         }
       ],
       "monthly": [
@@ -4163,7 +4178,7 @@
           "label": "Nov 2026",
           "start": "2026-11-01",
           "end": "2026-11-30",
-          "is_partial": true,
+          "is_partial": false,
           "review_count": 16,
           "average_score": 4.44,
           "stars": {
@@ -4265,13 +4280,48 @@
               }
             }
           ]
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 2026",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "is_partial": true,
+          "review_count": 1,
+          "average_score": 5.0,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 1
+          },
+          "low_star_count": 0,
+          "positive_count": 1,
+          "complaint_themes": [],
+          "positive_themes": [
+            {
+              "theme": "service_recovery",
+              "label": "Helpful service / recovery",
+              "count": 1,
+              "share": 100.0,
+              "previous_count": 5,
+              "delta_vs_previous": -4,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-01T03:05:33Z",
+                "text": "Great customer service We have been looking for the right bed for our son and we found the Lifely bed which we all loved. We took advantage of the black Friday sales and ordered the one we wanted as it showed as in stock. After an issue at checkout when the discounts didn’t work, I emailed the cust…",
+                "url": "https://www.trustpilot.com/reviews/6b0e1d5ddc448ce4c597f193"
+              }
+            }
+          ]
         }
       ],
       "regions": [
         {
           "key": "AU",
           "label": "Australia",
-          "records": 330,
+          "records": 331,
           "weekly": [
             {
               "key": "2026-03-30",
@@ -7322,19 +7372,34 @@
               "start": "2026-11-30",
               "end": "2026-12-06",
               "is_partial": true,
-              "review_count": 0,
-              "average_score": null,
+              "review_count": 1,
+              "average_score": 5.0,
               "stars": {
                 "1": 0,
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 0
+                "5": 1
               },
               "low_star_count": 0,
-              "positive_count": 0,
+              "positive_count": 1,
               "complaint_themes": [],
-              "positive_themes": []
+              "positive_themes": [
+                {
+                  "theme": "service_recovery",
+                  "label": "Helpful service / recovery",
+                  "count": 1,
+                  "share": 100.0,
+                  "previous_count": 0,
+                  "delta_vs_previous": 1,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-01T03:05:33Z",
+                    "text": "Great customer service We have been looking for the right bed for our son and we found the Lifely bed which we all loved. We took advantage of the black Friday sales and ordered the one we wanted as it showed as in stock. After an issue at checkout when the discounts didn’t work, I emailed the cust…",
+                    "url": "https://www.trustpilot.com/reviews/6b0e1d5ddc448ce4c597f193"
+                  }
+                }
+              ]
             }
           ],
           "monthly": [
@@ -8298,7 +8363,7 @@
               "label": "Nov 2026",
               "start": "2026-11-01",
               "end": "2026-11-30",
-              "is_partial": true,
+              "is_partial": false,
               "review_count": 16,
               "average_score": 4.44,
               "stars": {
@@ -8400,6 +8465,41 @@
                   }
                 }
               ]
+            },
+            {
+              "key": "2026-12",
+              "label": "Dec 2026",
+              "start": "2026-12-01",
+              "end": "2026-12-31",
+              "is_partial": true,
+              "review_count": 1,
+              "average_score": 5.0,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 1
+              },
+              "low_star_count": 0,
+              "positive_count": 1,
+              "complaint_themes": [],
+              "positive_themes": [
+                {
+                  "theme": "service_recovery",
+                  "label": "Helpful service / recovery",
+                  "count": 1,
+                  "share": 100.0,
+                  "previous_count": 5,
+                  "delta_vs_previous": -4,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-01T03:05:33Z",
+                    "text": "Great customer service We have been looking for the right bed for our son and we found the Lifely bed which we all loved. We took advantage of the black Friday sales and ordered the one we wanted as it showed as in stock. After an issue at checkout when the discounts didn’t work, I emailed the cust…",
+                    "url": "https://www.trustpilot.com/reviews/6b0e1d5ddc448ce4c597f193"
+                  }
+                }
+              ]
             }
           ]
         }
@@ -8413,12 +8513,12 @@
         "brand": "Little Lifely",
         "platform": "Trustpilot",
         "label": "Little Lifely Trustpilot",
-        "records": 247,
+        "records": 252,
         "first_review_at": "2026-05-18T02:56:25Z",
-        "last_review_at": "2026-11-29T10:50:28Z",
+        "last_review_at": "2026-12-01T04:09:57Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 247,
+        "region_records": 252,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -9952,19 +10052,62 @@
           "start": "2026-11-30",
           "end": "2026-12-06",
           "is_partial": true,
-          "review_count": 0,
-          "average_score": null,
+          "review_count": 5,
+          "average_score": 5.0,
           "stars": {
             "1": 0,
             "2": 0,
             "3": 0,
             "4": 0,
-            "5": 0
+            "5": 5
           },
           "low_star_count": 0,
-          "positive_count": 0,
+          "positive_count": 5,
           "complaint_themes": [],
-          "positive_themes": []
+          "positive_themes": [
+            {
+              "theme": "shipping_positive",
+              "label": "Fast or clear delivery",
+              "count": 2,
+              "share": 40.0,
+              "previous_count": 3,
+              "delta_vs_previous": -1,
+              "example": {
+                "rating": 5,
+                "date": "2026-11-30T06:40:10Z",
+                "text": "Fast shipping Fast shipping, easy set up and my toddler loves the bed! Amazing quality. :)",
+                "url": "https://www.trustpilot.com/reviews/6b0cfe2afbbe17cc415739ff"
+              }
+            },
+            {
+              "theme": "comfort_product_love",
+              "label": "Comfort and product feel",
+              "count": 2,
+              "share": 40.0,
+              "previous_count": 8,
+              "delta_vs_previous": -6,
+              "example": {
+                "rating": 5,
+                "date": "2026-11-30T11:23:10Z",
+                "text": "A Wonderful Experience! ⭐⭐⭐⭐⭐ Such a lovely experience with Little Lifely! A special shout-out to Craig, who has been absolutely wonderful to deal with. Communication has been fantastic, and the whole experience has been so positive from the beginning. The feel and quality of the bed are honestly i…",
+                "url": "https://www.trustpilot.com/reviews/6b0d407efd46c329b60ae7c7"
+              }
+            },
+            {
+              "theme": "service_recovery",
+              "label": "Helpful service / recovery",
+              "count": 1,
+              "share": 20.0,
+              "previous_count": 5,
+              "delta_vs_previous": -4,
+              "example": {
+                "rating": 5,
+                "date": "2026-11-30T06:22:28Z",
+                "text": "Incredibly customer service. We really love our bed, it's so super comfy. I must say the little lifely customer service is 10/10, we had an issue with the underneath of the bed and they have replaced our bed free of charge and gone above and beyond. They literally replied within minutes via email,…",
+                "url": "https://www.trustpilot.com/reviews/6b0cfa0426299bee09d66274"
+              }
+            }
+          ]
         }
       ],
       "monthly": [
@@ -10415,18 +10558,18 @@
           "label": "Nov 2026",
           "start": "2026-11-01",
           "end": "2026-11-30",
-          "is_partial": true,
-          "review_count": 103,
+          "is_partial": false,
+          "review_count": 106,
           "average_score": 4.77,
           "stars": {
             "1": 2,
             "2": 1,
             "3": 2,
             "4": 9,
-            "5": 89
+            "5": 92
           },
           "low_star_count": 3,
-          "positive_count": 98,
+          "positive_count": 101,
           "complaint_themes": [
             {
               "theme": "assembly_setup_use",
@@ -10478,10 +10621,10 @@
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 40,
-              "share": 40.8,
+              "count": 41,
+              "share": 40.6,
               "previous_count": 21,
-              "delta_vs_previous": 19,
+              "delta_vs_previous": 20,
               "example": {
                 "rating": 5,
                 "date": "2026-11-01T01:50:02Z",
@@ -10492,10 +10635,10 @@
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 29,
-              "share": 29.6,
+              "count": 30,
+              "share": 29.7,
               "previous_count": 6,
-              "delta_vs_previous": 23,
+              "delta_vs_previous": 24,
               "example": {
                 "rating": 5,
                 "date": "2026-11-03T03:19:21Z",
@@ -10506,10 +10649,10 @@
             {
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
-              "count": 12,
-              "share": 12.2,
+              "count": 13,
+              "share": 12.9,
               "previous_count": 7,
-              "delta_vs_previous": 5,
+              "delta_vs_previous": 6,
               "example": {
                 "rating": 5,
                 "date": "2026-11-03T04:10:42Z",
@@ -10521,7 +10664,7 @@
               "theme": "easy_setup_conversion",
               "label": "Easy setup / quick transform",
               "count": 11,
-              "share": 11.2,
+              "share": 10.9,
               "previous_count": 2,
               "delta_vs_previous": 9,
               "example": {
@@ -10532,13 +10675,62 @@
               }
             }
           ]
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 2026",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
+          "is_partial": true,
+          "review_count": 2,
+          "average_score": 5.0,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 2
+          },
+          "low_star_count": 0,
+          "positive_count": 2,
+          "complaint_themes": [],
+          "positive_themes": [
+            {
+              "theme": "comfort_product_love",
+              "label": "Comfort and product feel",
+              "count": 1,
+              "share": 50.0,
+              "previous_count": 41,
+              "delta_vs_previous": -40,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-01T00:48:27Z",
+                "text": "Such a great toddler bed This bed is such a lifesaver for my active little boy. No worrying about him falling out of bed or jumping off the bedhead, and I can fit in the bed quite comfortably with him. My 6 year old daughter sometimes sneaks in with us too!",
+                "url": "https://www.trustpilot.com/reviews/6b0dfd3bbb2ee5f07106b30f"
+              }
+            },
+            {
+              "theme": "shipping_positive",
+              "label": "Fast or clear delivery",
+              "count": 1,
+              "share": 50.0,
+              "previous_count": 13,
+              "delta_vs_previous": -12,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-01T04:09:57Z",
+                "text": "The team were amazing and fast… The team were amazing and fast shipping. When we received our parcel there was one carton missing and when I reached out to follow up we had a solution within half an hour. Customer service absolutely first class 🙌🏻",
+                "url": "https://www.trustpilot.com/reviews/6b0e2c7541fdc50c6d957e1b"
+              }
+            }
+          ]
         }
       ],
       "regions": [
         {
           "key": "AU",
           "label": "Australia",
-          "records": 247,
+          "records": 252,
           "weekly": [
             {
               "key": "2026-05-18",
@@ -12069,19 +12261,62 @@
               "start": "2026-11-30",
               "end": "2026-12-06",
               "is_partial": true,
-              "review_count": 0,
-              "average_score": null,
+              "review_count": 5,
+              "average_score": 5.0,
               "stars": {
                 "1": 0,
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 0
+                "5": 5
               },
               "low_star_count": 0,
-              "positive_count": 0,
+              "positive_count": 5,
               "complaint_themes": [],
-              "positive_themes": []
+              "positive_themes": [
+                {
+                  "theme": "shipping_positive",
+                  "label": "Fast or clear delivery",
+                  "count": 2,
+                  "share": 40.0,
+                  "previous_count": 3,
+                  "delta_vs_previous": -1,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-11-30T06:40:10Z",
+                    "text": "Fast shipping Fast shipping, easy set up and my toddler loves the bed! Amazing quality. :)",
+                    "url": "https://www.trustpilot.com/reviews/6b0cfe2afbbe17cc415739ff"
+                  }
+                },
+                {
+                  "theme": "comfort_product_love",
+                  "label": "Comfort and product feel",
+                  "count": 2,
+                  "share": 40.0,
+                  "previous_count": 8,
+                  "delta_vs_previous": -6,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-11-30T11:23:10Z",
+                    "text": "A Wonderful Experience! ⭐⭐⭐⭐⭐ Such a lovely experience with Little Lifely! A special shout-out to Craig, who has been absolutely wonderful to deal with. Communication has been fantastic, and the whole experience has been so positive from the beginning. The feel and quality of the bed are honestly i…",
+                    "url": "https://www.trustpilot.com/reviews/6b0d407efd46c329b60ae7c7"
+                  }
+                },
+                {
+                  "theme": "service_recovery",
+                  "label": "Helpful service / recovery",
+                  "count": 1,
+                  "share": 20.0,
+                  "previous_count": 5,
+                  "delta_vs_previous": -4,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-11-30T06:22:28Z",
+                    "text": "Incredibly customer service. We really love our bed, it's so super comfy. I must say the little lifely customer service is 10/10, we had an issue with the underneath of the bed and they have replaced our bed free of charge and gone above and beyond. They literally replied within minutes via email,…",
+                    "url": "https://www.trustpilot.com/reviews/6b0cfa0426299bee09d66274"
+                  }
+                }
+              ]
             }
           ],
           "monthly": [
@@ -12532,18 +12767,18 @@
               "label": "Nov 2026",
               "start": "2026-11-01",
               "end": "2026-11-30",
-              "is_partial": true,
-              "review_count": 103,
+              "is_partial": false,
+              "review_count": 106,
               "average_score": 4.77,
               "stars": {
                 "1": 2,
                 "2": 1,
                 "3": 2,
                 "4": 9,
-                "5": 89
+                "5": 92
               },
               "low_star_count": 3,
-              "positive_count": 98,
+              "positive_count": 101,
               "complaint_themes": [
                 {
                   "theme": "assembly_setup_use",
@@ -12595,10 +12830,10 @@
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 40,
-                  "share": 40.8,
+                  "count": 41,
+                  "share": 40.6,
                   "previous_count": 21,
-                  "delta_vs_previous": 19,
+                  "delta_vs_previous": 20,
                   "example": {
                     "rating": 5,
                     "date": "2026-11-01T01:50:02Z",
@@ -12609,10 +12844,10 @@
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 29,
-                  "share": 29.6,
+                  "count": 30,
+                  "share": 29.7,
                   "previous_count": 6,
-                  "delta_vs_previous": 23,
+                  "delta_vs_previous": 24,
                   "example": {
                     "rating": 5,
                     "date": "2026-11-03T03:19:21Z",
@@ -12623,10 +12858,10 @@
                 {
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
-                  "count": 12,
-                  "share": 12.2,
+                  "count": 13,
+                  "share": 12.9,
                   "previous_count": 7,
-                  "delta_vs_previous": 5,
+                  "delta_vs_previous": 6,
                   "example": {
                     "rating": 5,
                     "date": "2026-11-03T04:10:42Z",
@@ -12638,7 +12873,7 @@
                   "theme": "easy_setup_conversion",
                   "label": "Easy setup / quick transform",
                   "count": 11,
-                  "share": 11.2,
+                  "share": 10.9,
                   "previous_count": 2,
                   "delta_vs_previous": 9,
                   "example": {
@@ -12646,6 +12881,55 @@
                     "date": "2026-11-02T04:50:17Z",
                     "text": "Was easy to assemble Was easy to assemble, and my son loves his big boy bed",
                     "url": "https://www.trustpilot.com/reviews/6ae7fa69d7da341fc96794ee"
+                  }
+                }
+              ]
+            },
+            {
+              "key": "2026-12",
+              "label": "Dec 2026",
+              "start": "2026-12-01",
+              "end": "2026-12-31",
+              "is_partial": true,
+              "review_count": 2,
+              "average_score": 5.0,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 2
+              },
+              "low_star_count": 0,
+              "positive_count": 2,
+              "complaint_themes": [],
+              "positive_themes": [
+                {
+                  "theme": "comfort_product_love",
+                  "label": "Comfort and product feel",
+                  "count": 1,
+                  "share": 50.0,
+                  "previous_count": 41,
+                  "delta_vs_previous": -40,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-01T00:48:27Z",
+                    "text": "Such a great toddler bed This bed is such a lifesaver for my active little boy. No worrying about him falling out of bed or jumping off the bedhead, and I can fit in the bed quite comfortably with him. My 6 year old daughter sometimes sneaks in with us too!",
+                    "url": "https://www.trustpilot.com/reviews/6b0dfd3bbb2ee5f07106b30f"
+                  }
+                },
+                {
+                  "theme": "shipping_positive",
+                  "label": "Fast or clear delivery",
+                  "count": 1,
+                  "share": 50.0,
+                  "previous_count": 13,
+                  "delta_vs_previous": -12,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-01T04:09:57Z",
+                    "text": "The team were amazing and fast… The team were amazing and fast shipping. When we received our parcel there was one carton missing and when I reached out to follow up we had a solution within half an hour. Customer service absolutely first class 🙌🏻",
+                    "url": "https://www.trustpilot.com/reviews/6b0e2c7541fdc50c6d957e1b"
                   }
                 }
               ]
@@ -13533,6 +13817,26 @@
           "label": "Nov 2026",
           "start": "2026-11-01",
           "end": "2026-11-30",
+          "is_partial": false,
+          "review_count": 0,
+          "average_score": null,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "low_star_count": 0,
+          "positive_count": 0,
+          "complaint_themes": [],
+          "positive_themes": []
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 2026",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
           "is_partial": true,
           "review_count": 0,
           "average_score": null,
@@ -14416,6 +14720,26 @@
               "label": "Nov 2026",
               "start": "2026-11-01",
               "end": "2026-11-30",
+              "is_partial": false,
+              "review_count": 0,
+              "average_score": null,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              },
+              "low_star_count": 0,
+              "positive_count": 0,
+              "complaint_themes": [],
+              "positive_themes": []
+            },
+            {
+              "key": "2026-12",
+              "label": "Dec 2026",
+              "start": "2026-12-01",
+              "end": "2026-12-31",
               "is_partial": true,
               "review_count": 0,
               "average_score": null,
@@ -21910,6 +22234,26 @@
           "label": "Nov 2026",
           "start": "2026-11-01",
           "end": "2026-11-30",
+          "is_partial": false,
+          "review_count": 0,
+          "average_score": null,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "low_star_count": 0,
+          "positive_count": 0,
+          "complaint_themes": [],
+          "positive_themes": []
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 2026",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
           "is_partial": true,
           "review_count": 0,
           "average_score": null,
@@ -29389,6 +29733,26 @@
               "label": "Nov 2026",
               "start": "2026-11-01",
               "end": "2026-11-30",
+              "is_partial": false,
+              "review_count": 0,
+              "average_score": null,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              },
+              "low_star_count": 0,
+              "positive_count": 0,
+              "complaint_themes": [],
+              "positive_themes": []
+            },
+            {
+              "key": "2026-12",
+              "label": "Dec 2026",
+              "start": "2026-12-01",
+              "end": "2026-12-31",
               "is_partial": true,
               "review_count": 0,
               "average_score": null,
@@ -33733,6 +34097,26 @@
           "label": "Nov 2026",
           "start": "2026-11-01",
           "end": "2026-11-30",
+          "is_partial": false,
+          "review_count": 0,
+          "average_score": null,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "low_star_count": 0,
+          "positive_count": 0,
+          "complaint_themes": [],
+          "positive_themes": []
+        },
+        {
+          "key": "2026-12",
+          "label": "Dec 2026",
+          "start": "2026-12-01",
+          "end": "2026-12-31",
           "is_partial": true,
           "review_count": 0,
           "average_score": null,
@@ -38062,6 +38446,26 @@
               "label": "Nov 2026",
               "start": "2026-11-01",
               "end": "2026-11-30",
+              "is_partial": false,
+              "review_count": 0,
+              "average_score": null,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              },
+              "low_star_count": 0,
+              "positive_count": 0,
+              "complaint_themes": [],
+              "positive_themes": []
+            },
+            {
+              "key": "2026-12",
+              "label": "Dec 2026",
+              "start": "2026-12-01",
+              "end": "2026-12-31",
               "is_partial": true,
               "review_count": 0,
               "average_score": null,
@@ -38088,12 +38492,12 @@
       "brand": "Lifely",
       "platform": "Trustpilot",
       "label": "Lifely Trustpilot",
-      "records": 330,
+      "records": 331,
       "first_review_at": "2026-03-30T03:09:17Z",
-      "last_review_at": "2026-11-29T09:15:39Z",
+      "last_review_at": "2026-12-01T03:05:33Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 330,
+      "region_records": 331,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -38101,12 +38505,12 @@
       "brand": "Little Lifely",
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
-      "records": 247,
+      "records": 252,
       "first_review_at": "2026-05-18T02:56:25Z",
-      "last_review_at": "2026-11-29T10:50:28Z",
+      "last_review_at": "2026-12-01T04:09:57Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 247,
+      "region_records": 252,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
