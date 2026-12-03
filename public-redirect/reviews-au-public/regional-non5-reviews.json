@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-02T06:01:17+00:00",
+  "generated_at": "2026-12-03T06:02:25+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-02",
+    "through": "2026-12-03",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-01",
+    "latest_non5_review": "2026-12-03",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-02T06:01:17Z"
+    "source_checked_at": "2026-12-03T06:02:24Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,19 +44,19 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 157,
+    "reviews": 158,
     "ratings": {
       "1": 71,
       "2": 20,
       "3": 22,
-      "4": 44
+      "4": 45
     },
     "profiles": {
       "lifely.com.au": 130,
-      "littlelifely.com": 27
+      "littlelifely.com": 28
     },
     "categories": {
-      "assembly_instructions_hardware": 7,
+      "assembly_instructions_hardware": 8,
       "comfort_design_fit_usability": 24,
       "courier_tracking_delivery_handling": 31,
       "customer_service_communication": 9,
@@ -71,6 +71,19 @@
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "littlelifely.com",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-02",
+      "rating": 4,
+      "category": "assembly_instructions_hardware",
+      "delivery_related": false,
+      "title": "No Complaints",
+      "excerpt": "I had to have help putting it together but otherwise it’s been fantastic, it’s sturdy, mattress is very comfortable, and between pet hair, dust, and spills it has been awesome being able to wash the covers and super light to move when cleaning floors",
+      "url": "https://www.trustpilot.com/reviews/6b0fb1a0c3f44bc26dcce6e9"
+    },
     {
       "region": "AU",
       "profile": "lifely.com.au",

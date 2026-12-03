@@ -5,7 +5,7 @@
     "label": "Australia only",
     "rule": "Includes only source-attributed Australian reviews. Unknown and non-Australian records are excluded."
   },
-  "last_updated": "2026-12-02T06:01:17Z",
+  "last_updated": "2026-12-03T06:02:25Z",
   "metric_definition": "Captured AU review history only. Scores are calculated from dated, source-attributed Australian reviews and are not global platform scores.",
   "sources": [
     {
@@ -36,19 +36,19 @@
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/littlelifely.com",
-      "score": 4.82,
-      "total_reviews": 255,
+      "score": 4.81,
+      "total_reviews": 258,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 255,
+      "history_records": 258,
       "history_first_review_at": "2026-05-18T02:56:25Z",
-      "history_last_review_at": "2026-12-01T11:06:35Z",
+      "history_last_review_at": "2026-12-03T05:33:47Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 255,
+      "region_records": 258,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -8513,12 +8513,12 @@
         "brand": "Little Lifely",
         "platform": "Trustpilot",
         "label": "Little Lifely Trustpilot",
-        "records": 255,
+        "records": 258,
         "first_review_at": "2026-05-18T02:56:25Z",
-        "last_review_at": "2026-12-01T11:06:35Z",
+        "last_review_at": "2026-12-03T05:33:47Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 255,
+        "region_records": 258,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -10052,24 +10052,24 @@
           "start": "2026-11-30",
           "end": "2026-12-06",
           "is_partial": true,
-          "review_count": 8,
-          "average_score": 5.0,
+          "review_count": 11,
+          "average_score": 4.91,
           "stars": {
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 0,
-            "5": 8
+            "4": 1,
+            "5": 10
           },
           "low_star_count": 0,
-          "positive_count": 8,
+          "positive_count": 11,
           "complaint_themes": [],
           "positive_themes": [
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
               "count": 3,
-              "share": 37.5,
+              "share": 27.3,
               "previous_count": 5,
               "delta_vs_previous": -2,
               "example": {
@@ -10082,10 +10082,10 @@
             {
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
-              "count": 2,
-              "share": 25.0,
+              "count": 3,
+              "share": 27.3,
               "previous_count": 3,
-              "delta_vs_previous": -1,
+              "delta_vs_previous": 0,
               "example": {
                 "rating": 5,
                 "date": "2026-11-30T06:40:10Z",
@@ -10096,10 +10096,10 @@
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 2,
-              "share": 25.0,
+              "count": 3,
+              "share": 27.3,
               "previous_count": 8,
-              "delta_vs_previous": -6,
+              "delta_vs_previous": -5,
               "example": {
                 "rating": 5,
                 "date": "2026-11-30T11:23:10Z",
@@ -10110,10 +10110,10 @@
             {
               "theme": "other",
               "label": "Other feedback",
-              "count": 1,
-              "share": 12.5,
+              "count": 2,
+              "share": 18.2,
               "previous_count": 3,
-              "delta_vs_previous": -2,
+              "delta_vs_previous": -1,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T11:06:35Z",
@@ -10697,40 +10697,26 @@
           "start": "2026-12-01",
           "end": "2026-12-31",
           "is_partial": true,
-          "review_count": 5,
-          "average_score": 5.0,
+          "review_count": 8,
+          "average_score": 4.88,
           "stars": {
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 0,
-            "5": 5
+            "4": 1,
+            "5": 7
           },
           "low_star_count": 0,
-          "positive_count": 5,
+          "positive_count": 8,
           "complaint_themes": [],
           "positive_themes": [
             {
-              "theme": "service_recovery",
-              "label": "Helpful service / recovery",
-              "count": 2,
-              "share": 40.0,
-              "previous_count": 30,
-              "delta_vs_previous": -28,
-              "example": {
-                "rating": 5,
-                "date": "2026-12-01T10:34:35Z",
-                "text": "Marianne was fantastic to work with Marianne was fantastic to work with. Great customer service. Would order again!",
-                "url": "https://www.trustpilot.com/reviews/6b0e869b35dbd1f82cc626d0"
-              }
-            },
-            {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 1,
-              "share": 20.0,
+              "count": 2,
+              "share": 25.0,
               "previous_count": 41,
-              "delta_vs_previous": -40,
+              "delta_vs_previous": -39,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T00:48:27Z",
@@ -10741,10 +10727,10 @@
             {
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
-              "count": 1,
-              "share": 20.0,
+              "count": 2,
+              "share": 25.0,
               "previous_count": 13,
-              "delta_vs_previous": -12,
+              "delta_vs_previous": -11,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T04:09:57Z",
@@ -10753,12 +10739,26 @@
               }
             },
             {
+              "theme": "service_recovery",
+              "label": "Helpful service / recovery",
+              "count": 2,
+              "share": 25.0,
+              "previous_count": 30,
+              "delta_vs_previous": -28,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-01T10:34:35Z",
+                "text": "Marianne was fantastic to work with Marianne was fantastic to work with. Great customer service. Would order again!",
+                "url": "https://www.trustpilot.com/reviews/6b0e869b35dbd1f82cc626d0"
+              }
+            },
+            {
               "theme": "other",
               "label": "Other feedback",
-              "count": 1,
-              "share": 20.0,
+              "count": 2,
+              "share": 25.0,
               "previous_count": 6,
-              "delta_vs_previous": -5,
+              "delta_vs_previous": -4,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T11:06:35Z",
@@ -10774,7 +10774,7 @@
         {
           "key": "AU",
           "label": "Australia",
-          "records": 255,
+          "records": 258,
           "weekly": [
             {
               "key": "2026-05-18",
@@ -12305,24 +12305,24 @@
               "start": "2026-11-30",
               "end": "2026-12-06",
               "is_partial": true,
-              "review_count": 8,
-              "average_score": 5.0,
+              "review_count": 11,
+              "average_score": 4.91,
               "stars": {
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 0,
-                "5": 8
+                "4": 1,
+                "5": 10
               },
               "low_star_count": 0,
-              "positive_count": 8,
+              "positive_count": 11,
               "complaint_themes": [],
               "positive_themes": [
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
                   "count": 3,
-                  "share": 37.5,
+                  "share": 27.3,
                   "previous_count": 5,
                   "delta_vs_previous": -2,
                   "example": {
@@ -12335,10 +12335,10 @@
                 {
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
-                  "count": 2,
-                  "share": 25.0,
+                  "count": 3,
+                  "share": 27.3,
                   "previous_count": 3,
-                  "delta_vs_previous": -1,
+                  "delta_vs_previous": 0,
                   "example": {
                     "rating": 5,
                     "date": "2026-11-30T06:40:10Z",
@@ -12349,10 +12349,10 @@
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 2,
-                  "share": 25.0,
+                  "count": 3,
+                  "share": 27.3,
                   "previous_count": 8,
-                  "delta_vs_previous": -6,
+                  "delta_vs_previous": -5,
                   "example": {
                     "rating": 5,
                     "date": "2026-11-30T11:23:10Z",
@@ -12363,10 +12363,10 @@
                 {
                   "theme": "other",
                   "label": "Other feedback",
-                  "count": 1,
-                  "share": 12.5,
+                  "count": 2,
+                  "share": 18.2,
                   "previous_count": 3,
-                  "delta_vs_previous": -2,
+                  "delta_vs_previous": -1,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T11:06:35Z",
@@ -12950,40 +12950,26 @@
               "start": "2026-12-01",
               "end": "2026-12-31",
               "is_partial": true,
-              "review_count": 5,
-              "average_score": 5.0,
+              "review_count": 8,
+              "average_score": 4.88,
               "stars": {
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 0,
-                "5": 5
+                "4": 1,
+                "5": 7
               },
               "low_star_count": 0,
-              "positive_count": 5,
+              "positive_count": 8,
               "complaint_themes": [],
               "positive_themes": [
                 {
-                  "theme": "service_recovery",
-                  "label": "Helpful service / recovery",
-                  "count": 2,
-                  "share": 40.0,
-                  "previous_count": 30,
-                  "delta_vs_previous": -28,
-                  "example": {
-                    "rating": 5,
-                    "date": "2026-12-01T10:34:35Z",
-                    "text": "Marianne was fantastic to work with Marianne was fantastic to work with. Great customer service. Would order again!",
-                    "url": "https://www.trustpilot.com/reviews/6b0e869b35dbd1f82cc626d0"
-                  }
-                },
-                {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 1,
-                  "share": 20.0,
+                  "count": 2,
+                  "share": 25.0,
                   "previous_count": 41,
-                  "delta_vs_previous": -40,
+                  "delta_vs_previous": -39,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T00:48:27Z",
@@ -12994,10 +12980,10 @@
                 {
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
-                  "count": 1,
-                  "share": 20.0,
+                  "count": 2,
+                  "share": 25.0,
                   "previous_count": 13,
-                  "delta_vs_previous": -12,
+                  "delta_vs_previous": -11,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T04:09:57Z",
@@ -13006,12 +12992,26 @@
                   }
                 },
                 {
+                  "theme": "service_recovery",
+                  "label": "Helpful service / recovery",
+                  "count": 2,
+                  "share": 25.0,
+                  "previous_count": 30,
+                  "delta_vs_previous": -28,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-01T10:34:35Z",
+                    "text": "Marianne was fantastic to work with Marianne was fantastic to work with. Great customer service. Would order again!",
+                    "url": "https://www.trustpilot.com/reviews/6b0e869b35dbd1f82cc626d0"
+                  }
+                },
+                {
                   "theme": "other",
                   "label": "Other feedback",
-                  "count": 1,
-                  "share": 20.0,
+                  "count": 2,
+                  "share": 25.0,
                   "previous_count": 6,
-                  "delta_vs_previous": -5,
+                  "delta_vs_previous": -4,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T11:06:35Z",
@@ -38593,12 +38593,12 @@
       "brand": "Little Lifely",
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
-      "records": 255,
+      "records": 258,
       "first_review_at": "2026-05-18T02:56:25Z",
-      "last_review_at": "2026-12-01T11:06:35Z",
+      "last_review_at": "2026-12-03T05:33:47Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 255,
+      "region_records": 258,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
