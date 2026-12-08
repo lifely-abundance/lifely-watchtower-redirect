@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-07T06:14:59+00:00",
+  "generated_at": "2026-12-08T06:01:40+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-07",
+    "through": "2026-12-08",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-06",
+    "latest_non5_review": "2026-12-08",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-07T06:14:58Z"
+    "source_checked_at": "2026-12-08T06:01:40Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,33 +44,59 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 160,
+    "reviews": 162,
     "ratings": {
-      "1": 72,
-      "2": 20,
+      "1": 73,
+      "2": 21,
       "3": 23,
       "4": 45
     },
     "profiles": {
-      "lifely.com.au": 130,
-      "littlelifely.com": 30
+      "lifely.com.au": 131,
+      "littlelifely.com": 31
     },
     "categories": {
       "assembly_instructions_hardware": 8,
-      "comfort_design_fit_usability": 25,
+      "comfort_design_fit_usability": 26,
       "courier_tracking_delivery_handling": 31,
       "customer_service_communication": 9,
       "damaged_on_arrival": 4,
       "delivery_delay_preorder_stock": 25,
       "no_explicit_complaint": 16,
       "price_value_expectation": 2,
-      "product_quality_defect_durability": 13,
+      "product_quality_defect_durability": 14,
       "return_refund_cancellation_warranty": 10,
       "website_ordering_payment_promotion": 3,
       "wrong_missing_incomplete_order": 14
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "littlelifely.com",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-08",
+      "rating": 1,
+      "category": "comfort_design_fit_usability",
+      "delivery_related": false,
+      "title": "I need someone to speak about to get a…",
+      "excerpt": "I need someone to speak about to get a refunded or get my money back because I was unable to fit the cover because it was 2 small and broke all the zippers and also the back piece ( head board ), has a hole in it and it’s coming apart and the fluff is everywhere.",
+      "url": "https://www.trustpilot.com/reviews/6b1778f469dd6e79ef8a4e16"
+    },
+    {
+      "region": "AU",
+      "profile": "lifely.com.au",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-07",
+      "rating": 2,
+      "category": "product_quality_defect_durability",
+      "delivery_related": false,
+      "title": "Product Broken",
+      "excerpt": "The laptop stand that came with the chair was broken. Please send me a new one that’s intact.",
+      "url": "https://www.trustpilot.com/reviews/6b166ded3f14e7603717fced"
+    },
     {
       "region": "AU",
       "profile": "littlelifely.com",

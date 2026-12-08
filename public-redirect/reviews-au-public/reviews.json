@@ -5,7 +5,7 @@
     "label": "Australia only",
     "rule": "Includes only source-attributed Australian reviews. Unknown and non-Australian records are excluded."
   },
-  "last_updated": "2026-12-07T06:14:59Z",
+  "last_updated": "2026-12-08T06:01:40Z",
   "metric_definition": "Captured AU review history only. Scores are calculated from dated, source-attributed Australian reviews and are not global platform scores.",
   "sources": [
     {
@@ -15,18 +15,18 @@
       "label": "Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/lifely.com.au",
       "score": 4.02,
-      "total_reviews": 331,
+      "total_reviews": 332,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 331,
+      "history_records": 332,
       "history_first_review_at": "2026-03-30T03:09:17Z",
-      "history_last_review_at": "2026-12-01T03:05:33Z",
+      "history_last_review_at": "2026-12-07T10:27:25Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 331,
+      "region_records": 332,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -36,19 +36,19 @@
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/littlelifely.com",
-      "score": 4.8,
-      "total_reviews": 269,
+      "score": 4.79,
+      "total_reviews": 272,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 269,
+      "history_records": 272,
       "history_first_review_at": "2026-05-18T02:56:25Z",
-      "history_last_review_at": "2026-12-07T06:11:15Z",
+      "history_last_review_at": "2026-12-08T05:26:45Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 269,
+      "region_records": 272,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -128,12 +128,12 @@
         "brand": "Lifely",
         "platform": "Trustpilot",
         "label": "Lifely Trustpilot",
-        "records": 331,
+        "records": 332,
         "first_review_at": "2026-03-30T03:09:17Z",
-        "last_review_at": "2026-12-01T03:05:33Z",
+        "last_review_at": "2026-12-07T10:27:25Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 331,
+        "region_records": 332,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -3222,18 +3222,34 @@
           "start": "2026-12-07",
           "end": "2026-12-13",
           "is_partial": true,
-          "review_count": 0,
-          "average_score": null,
+          "review_count": 1,
+          "average_score": 2.0,
           "stars": {
             "1": 0,
-            "2": 0,
+            "2": 1,
             "3": 0,
             "4": 0,
             "5": 0
           },
-          "low_star_count": 0,
+          "low_star_count": 1,
           "positive_count": 0,
-          "complaint_themes": [],
+          "complaint_themes": [
+            {
+              "theme": "damage_fault_quality",
+              "label": "Damage, faults, or product QA",
+              "count": 1,
+              "share": 100.0,
+              "previous_count": 0,
+              "delta_vs_previous": 1,
+              "example": {
+                "rating": 2,
+                "date": "2026-12-07T10:27:25Z",
+                "text": "Product Broken The laptop stand that came with the chair was broken. Please send me a new one that’s intact.",
+                "url": "https://www.trustpilot.com/reviews/6b166ded3f14e7603717fced"
+              },
+              "recommended_action": "Route repeated defects to SKU-level QA with photos, order/batch context, and a split between transit and manufacturing damage."
+            }
+          ],
           "positive_themes": []
         }
       ],
@@ -4307,18 +4323,34 @@
           "start": "2026-12-01",
           "end": "2026-12-31",
           "is_partial": true,
-          "review_count": 1,
-          "average_score": 5.0,
+          "review_count": 2,
+          "average_score": 3.5,
           "stars": {
             "1": 0,
-            "2": 0,
+            "2": 1,
             "3": 0,
             "4": 0,
             "5": 1
           },
-          "low_star_count": 0,
+          "low_star_count": 1,
           "positive_count": 1,
-          "complaint_themes": [],
+          "complaint_themes": [
+            {
+              "theme": "damage_fault_quality",
+              "label": "Damage, faults, or product QA",
+              "count": 1,
+              "share": 100.0,
+              "previous_count": 0,
+              "delta_vs_previous": 1,
+              "example": {
+                "rating": 2,
+                "date": "2026-12-07T10:27:25Z",
+                "text": "Product Broken The laptop stand that came with the chair was broken. Please send me a new one that’s intact.",
+                "url": "https://www.trustpilot.com/reviews/6b166ded3f14e7603717fced"
+              },
+              "recommended_action": "Route repeated defects to SKU-level QA with photos, order/batch context, and a split between transit and manufacturing damage."
+            }
+          ],
           "positive_themes": [
             {
               "theme": "service_recovery",
@@ -4341,7 +4373,7 @@
         {
           "key": "AU",
           "label": "Australia",
-          "records": 331,
+          "records": 332,
           "weekly": [
             {
               "key": "2026-03-30",
@@ -7427,18 +7459,34 @@
               "start": "2026-12-07",
               "end": "2026-12-13",
               "is_partial": true,
-              "review_count": 0,
-              "average_score": null,
+              "review_count": 1,
+              "average_score": 2.0,
               "stars": {
                 "1": 0,
-                "2": 0,
+                "2": 1,
                 "3": 0,
                 "4": 0,
                 "5": 0
               },
-              "low_star_count": 0,
+              "low_star_count": 1,
               "positive_count": 0,
-              "complaint_themes": [],
+              "complaint_themes": [
+                {
+                  "theme": "damage_fault_quality",
+                  "label": "Damage, faults, or product QA",
+                  "count": 1,
+                  "share": 100.0,
+                  "previous_count": 0,
+                  "delta_vs_previous": 1,
+                  "example": {
+                    "rating": 2,
+                    "date": "2026-12-07T10:27:25Z",
+                    "text": "Product Broken The laptop stand that came with the chair was broken. Please send me a new one that’s intact.",
+                    "url": "https://www.trustpilot.com/reviews/6b166ded3f14e7603717fced"
+                  },
+                  "recommended_action": "Route repeated defects to SKU-level QA with photos, order/batch context, and a split between transit and manufacturing damage."
+                }
+              ],
               "positive_themes": []
             }
           ],
@@ -8512,18 +8560,34 @@
               "start": "2026-12-01",
               "end": "2026-12-31",
               "is_partial": true,
-              "review_count": 1,
-              "average_score": 5.0,
+              "review_count": 2,
+              "average_score": 3.5,
               "stars": {
                 "1": 0,
-                "2": 0,
+                "2": 1,
                 "3": 0,
                 "4": 0,
                 "5": 1
               },
-              "low_star_count": 0,
+              "low_star_count": 1,
               "positive_count": 1,
-              "complaint_themes": [],
+              "complaint_themes": [
+                {
+                  "theme": "damage_fault_quality",
+                  "label": "Damage, faults, or product QA",
+                  "count": 1,
+                  "share": 100.0,
+                  "previous_count": 0,
+                  "delta_vs_previous": 1,
+                  "example": {
+                    "rating": 2,
+                    "date": "2026-12-07T10:27:25Z",
+                    "text": "Product Broken The laptop stand that came with the chair was broken. Please send me a new one that’s intact.",
+                    "url": "https://www.trustpilot.com/reviews/6b166ded3f14e7603717fced"
+                  },
+                  "recommended_action": "Route repeated defects to SKU-level QA with photos, order/batch context, and a split between transit and manufacturing damage."
+                }
+              ],
               "positive_themes": [
                 {
                   "theme": "service_recovery",
@@ -8553,12 +8617,12 @@
         "brand": "Little Lifely",
         "platform": "Trustpilot",
         "label": "Little Lifely Trustpilot",
-        "records": 269,
+        "records": 272,
         "first_review_at": "2026-05-18T02:56:25Z",
-        "last_review_at": "2026-12-07T06:11:15Z",
+        "last_review_at": "2026-12-08T05:26:45Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 269,
+        "region_records": 272,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -10186,31 +10250,61 @@
           "start": "2026-12-07",
           "end": "2026-12-13",
           "is_partial": true,
-          "review_count": 2,
-          "average_score": 5.0,
+          "review_count": 5,
+          "average_score": 4.2,
           "stars": {
-            "1": 0,
+            "1": 1,
             "2": 0,
             "3": 0,
             "4": 0,
-            "5": 2
+            "5": 4
           },
-          "low_star_count": 0,
-          "positive_count": 2,
-          "complaint_themes": [],
+          "low_star_count": 1,
+          "positive_count": 4,
+          "complaint_themes": [
+            {
+              "theme": "comfort_fit_expectation",
+              "label": "Comfort / fit expectation gap",
+              "count": 1,
+              "share": 100.0,
+              "previous_count": 0,
+              "delta_vs_previous": 1,
+              "example": {
+                "rating": 1,
+                "date": "2026-12-08T05:26:45Z",
+                "text": "I need someone to speak about to get a… I need someone to speak about to get a refunded or get my money back because I was unable to fit the cover because it was 2 small and broke all the zippers and also the back piece ( head board ), has a hole in it and it’s coming apart and the fluff is everywh…",
+                "url": "https://www.trustpilot.com/reviews/6b1778f469dd6e79ef8a4e16"
+              },
+              "recommended_action": "Strengthen firmness, fit, dimensions-in-context, and intended-use guidance beside review proof on the PDP."
+            }
+          ],
           "positive_themes": [
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 2,
-              "share": 100.0,
+              "count": 3,
+              "share": 75.0,
               "previous_count": 5,
-              "delta_vs_previous": -3,
+              "delta_vs_previous": -2,
               "example": {
                 "rating": 5,
                 "date": "2026-12-07T05:29:53Z",
                 "text": "I had a great experience with the… I had a great experience with the Lifely support team. I initially contacted them regarding an issue with my Kurtz Side Table. Jaja from the support team was extremely helpful, understanding and professional throughout the process. She listened to my concerns, exp…",
                 "url": "https://www.trustpilot.com/reviews/6b1628311abb64ca7c5e788c"
+              }
+            },
+            {
+              "theme": "comfort_product_love",
+              "label": "Comfort and product feel",
+              "count": 1,
+              "share": 25.0,
+              "previous_count": 8,
+              "delta_vs_previous": -7,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-08T02:54:21Z",
+                "text": "Truly the cutest bed I’ve ever seen Truly the cutest bed I’ve ever seen. Mattress is super comfy and my daughters loveeeee their new bed",
+                "url": "https://www.trustpilot.com/reviews/6b17553d0ce96d469f19163a"
               }
             }
           ]
@@ -10788,23 +10882,23 @@
           "start": "2026-12-01",
           "end": "2026-12-31",
           "is_partial": true,
-          "review_count": 19,
-          "average_score": 4.63,
+          "review_count": 22,
+          "average_score": 4.5,
           "stars": {
-            "1": 1,
+            "1": 2,
             "2": 0,
             "3": 1,
             "4": 1,
-            "5": 16
+            "5": 18
           },
-          "low_star_count": 1,
-          "positive_count": 17,
+          "low_star_count": 2,
+          "positive_count": 19,
           "complaint_themes": [
             {
               "theme": "support_response_resolution",
               "label": "Support response / resolution loop",
               "count": 1,
-              "share": 100.0,
+              "share": 50.0,
               "previous_count": 1,
               "delta_vs_previous": 0,
               "example": {
@@ -10814,16 +10908,31 @@
                 "url": "https://www.trustpilot.com/reviews/6b13c801222b22487c7c0be7"
               },
               "recommended_action": "Use a named low-star rescue owner, a clear first-response window, and a close-the-loop update after resolution."
+            },
+            {
+              "theme": "comfort_fit_expectation",
+              "label": "Comfort / fit expectation gap",
+              "count": 1,
+              "share": 50.0,
+              "previous_count": 0,
+              "delta_vs_previous": 1,
+              "example": {
+                "rating": 1,
+                "date": "2026-12-08T05:26:45Z",
+                "text": "I need someone to speak about to get a… I need someone to speak about to get a refunded or get my money back because I was unable to fit the cover because it was 2 small and broke all the zippers and also the back piece ( head board ), has a hole in it and it’s coming apart and the fluff is everywh…",
+                "url": "https://www.trustpilot.com/reviews/6b1778f469dd6e79ef8a4e16"
+              },
+              "recommended_action": "Strengthen firmness, fit, dimensions-in-context, and intended-use guidance beside review proof on the PDP."
             }
           ],
           "positive_themes": [
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 7,
-              "share": 41.2,
+              "count": 8,
+              "share": 42.1,
               "previous_count": 41,
-              "delta_vs_previous": -34,
+              "delta_vs_previous": -33,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T00:48:27Z",
@@ -10834,10 +10943,10 @@
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 6,
-              "share": 35.3,
+              "count": 7,
+              "share": 36.8,
               "previous_count": 30,
-              "delta_vs_previous": -24,
+              "delta_vs_previous": -23,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T10:34:35Z",
@@ -10849,7 +10958,7 @@
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
               "count": 2,
-              "share": 11.8,
+              "share": 10.5,
               "previous_count": 13,
               "delta_vs_previous": -11,
               "example": {
@@ -10863,7 +10972,7 @@
               "theme": "other",
               "label": "Other feedback",
               "count": 2,
-              "share": 11.8,
+              "share": 10.5,
               "previous_count": 6,
               "delta_vs_previous": -4,
               "example": {
@@ -10881,7 +10990,7 @@
         {
           "key": "AU",
           "label": "Australia",
-          "records": 269,
+          "records": 272,
           "weekly": [
             {
               "key": "2026-05-18",
@@ -12506,31 +12615,61 @@
               "start": "2026-12-07",
               "end": "2026-12-13",
               "is_partial": true,
-              "review_count": 2,
-              "average_score": 5.0,
+              "review_count": 5,
+              "average_score": 4.2,
               "stars": {
-                "1": 0,
+                "1": 1,
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 2
+                "5": 4
               },
-              "low_star_count": 0,
-              "positive_count": 2,
-              "complaint_themes": [],
+              "low_star_count": 1,
+              "positive_count": 4,
+              "complaint_themes": [
+                {
+                  "theme": "comfort_fit_expectation",
+                  "label": "Comfort / fit expectation gap",
+                  "count": 1,
+                  "share": 100.0,
+                  "previous_count": 0,
+                  "delta_vs_previous": 1,
+                  "example": {
+                    "rating": 1,
+                    "date": "2026-12-08T05:26:45Z",
+                    "text": "I need someone to speak about to get a… I need someone to speak about to get a refunded or get my money back because I was unable to fit the cover because it was 2 small and broke all the zippers and also the back piece ( head board ), has a hole in it and it’s coming apart and the fluff is everywh…",
+                    "url": "https://www.trustpilot.com/reviews/6b1778f469dd6e79ef8a4e16"
+                  },
+                  "recommended_action": "Strengthen firmness, fit, dimensions-in-context, and intended-use guidance beside review proof on the PDP."
+                }
+              ],
               "positive_themes": [
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 2,
-                  "share": 100.0,
+                  "count": 3,
+                  "share": 75.0,
                   "previous_count": 5,
-                  "delta_vs_previous": -3,
+                  "delta_vs_previous": -2,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-07T05:29:53Z",
                     "text": "I had a great experience with the… I had a great experience with the Lifely support team. I initially contacted them regarding an issue with my Kurtz Side Table. Jaja from the support team was extremely helpful, understanding and professional throughout the process. She listened to my concerns, exp…",
                     "url": "https://www.trustpilot.com/reviews/6b1628311abb64ca7c5e788c"
+                  }
+                },
+                {
+                  "theme": "comfort_product_love",
+                  "label": "Comfort and product feel",
+                  "count": 1,
+                  "share": 25.0,
+                  "previous_count": 8,
+                  "delta_vs_previous": -7,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-08T02:54:21Z",
+                    "text": "Truly the cutest bed I’ve ever seen Truly the cutest bed I’ve ever seen. Mattress is super comfy and my daughters loveeeee their new bed",
+                    "url": "https://www.trustpilot.com/reviews/6b17553d0ce96d469f19163a"
                   }
                 }
               ]
@@ -13108,23 +13247,23 @@
               "start": "2026-12-01",
               "end": "2026-12-31",
               "is_partial": true,
-              "review_count": 19,
-              "average_score": 4.63,
+              "review_count": 22,
+              "average_score": 4.5,
               "stars": {
-                "1": 1,
+                "1": 2,
                 "2": 0,
                 "3": 1,
                 "4": 1,
-                "5": 16
+                "5": 18
               },
-              "low_star_count": 1,
-              "positive_count": 17,
+              "low_star_count": 2,
+              "positive_count": 19,
               "complaint_themes": [
                 {
                   "theme": "support_response_resolution",
                   "label": "Support response / resolution loop",
                   "count": 1,
-                  "share": 100.0,
+                  "share": 50.0,
                   "previous_count": 1,
                   "delta_vs_previous": 0,
                   "example": {
@@ -13134,16 +13273,31 @@
                     "url": "https://www.trustpilot.com/reviews/6b13c801222b22487c7c0be7"
                   },
                   "recommended_action": "Use a named low-star rescue owner, a clear first-response window, and a close-the-loop update after resolution."
+                },
+                {
+                  "theme": "comfort_fit_expectation",
+                  "label": "Comfort / fit expectation gap",
+                  "count": 1,
+                  "share": 50.0,
+                  "previous_count": 0,
+                  "delta_vs_previous": 1,
+                  "example": {
+                    "rating": 1,
+                    "date": "2026-12-08T05:26:45Z",
+                    "text": "I need someone to speak about to get a… I need someone to speak about to get a refunded or get my money back because I was unable to fit the cover because it was 2 small and broke all the zippers and also the back piece ( head board ), has a hole in it and it’s coming apart and the fluff is everywh…",
+                    "url": "https://www.trustpilot.com/reviews/6b1778f469dd6e79ef8a4e16"
+                  },
+                  "recommended_action": "Strengthen firmness, fit, dimensions-in-context, and intended-use guidance beside review proof on the PDP."
                 }
               ],
               "positive_themes": [
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 7,
-                  "share": 41.2,
+                  "count": 8,
+                  "share": 42.1,
                   "previous_count": 41,
-                  "delta_vs_previous": -34,
+                  "delta_vs_previous": -33,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T00:48:27Z",
@@ -13154,10 +13308,10 @@
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 6,
-                  "share": 35.3,
+                  "count": 7,
+                  "share": 36.8,
                   "previous_count": 30,
-                  "delta_vs_previous": -24,
+                  "delta_vs_previous": -23,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T10:34:35Z",
@@ -13169,7 +13323,7 @@
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
                   "count": 2,
-                  "share": 11.8,
+                  "share": 10.5,
                   "previous_count": 13,
                   "delta_vs_previous": -11,
                   "example": {
@@ -13183,7 +13337,7 @@
                   "theme": "other",
                   "label": "Other feedback",
                   "count": 2,
-                  "share": 11.8,
+                  "share": 10.5,
                   "previous_count": 6,
                   "delta_vs_previous": -4,
                   "example": {
@@ -38874,12 +39028,12 @@
       "brand": "Lifely",
       "platform": "Trustpilot",
       "label": "Lifely Trustpilot",
-      "records": 331,
+      "records": 332,
       "first_review_at": "2026-03-30T03:09:17Z",
-      "last_review_at": "2026-12-01T03:05:33Z",
+      "last_review_at": "2026-12-07T10:27:25Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 331,
+      "region_records": 332,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -38887,12 +39041,12 @@
       "brand": "Little Lifely",
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
-      "records": 269,
+      "records": 272,
       "first_review_at": "2026-05-18T02:56:25Z",
-      "last_review_at": "2026-12-07T06:11:15Z",
+      "last_review_at": "2026-12-08T05:26:45Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 269,
+      "region_records": 272,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
