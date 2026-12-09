@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-08T06:01:40+00:00",
+  "generated_at": "2026-12-09T06:01:41+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-08",
+    "through": "2026-12-09",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-08",
+    "latest_non5_review": "2026-12-09",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-08T06:01:40Z"
+    "source_checked_at": "2026-12-09T06:01:40Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,16 +44,16 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 162,
+    "reviews": 163,
     "ratings": {
       "1": 73,
       "2": 21,
       "3": 23,
-      "4": 45
+      "4": 46
     },
     "profiles": {
       "lifely.com.au": 131,
-      "littlelifely.com": 31
+      "littlelifely.com": 32
     },
     "categories": {
       "assembly_instructions_hardware": 8,
@@ -61,7 +61,7 @@
       "courier_tracking_delivery_handling": 31,
       "customer_service_communication": 9,
       "damaged_on_arrival": 4,
-      "delivery_delay_preorder_stock": 25,
+      "delivery_delay_preorder_stock": 26,
       "no_explicit_complaint": 16,
       "price_value_expectation": 2,
       "product_quality_defect_durability": 14,
@@ -71,6 +71,19 @@
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "littlelifely.com",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-09",
+      "rating": 4,
+      "category": "delivery_delay_preorder_stock",
+      "delivery_related": true,
+      "title": "We've ordered the Little Lifely Bed for…",
+      "excerpt": "We've ordered the Little Lifely Bed for our son which was on pre-order; now although there has been a delay in the order. Customer Service representative Jaja has been very transparent on the ETA and has supported us throughout this process - she has gone above and beyond to compensate us for this delay which has been great. It's lovely to see a company care and understand about their customers and the service they p",
+      "url": "https://www.trustpilot.com/reviews/6b18aa3326bb85569582400d"
+    },
     {
       "region": "AU",
       "profile": "littlelifely.com",
