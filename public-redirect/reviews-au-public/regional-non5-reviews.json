@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-09T06:01:41+00:00",
+  "generated_at": "2026-12-10T06:21:02+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-09",
+    "through": "2026-12-10",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-09",
+    "latest_non5_review": "2026-12-10",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-09T06:01:40Z"
+    "source_checked_at": "2026-12-10T06:21:01Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,16 +44,16 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 163,
+    "reviews": 164,
     "ratings": {
       "1": 73,
       "2": 21,
       "3": 23,
-      "4": 46
+      "4": 47
     },
     "profiles": {
       "lifely.com.au": 131,
-      "littlelifely.com": 32
+      "littlelifely.com": 33
     },
     "categories": {
       "assembly_instructions_hardware": 8,
@@ -62,7 +62,7 @@
       "customer_service_communication": 9,
       "damaged_on_arrival": 4,
       "delivery_delay_preorder_stock": 26,
-      "no_explicit_complaint": 16,
+      "no_explicit_complaint": 17,
       "price_value_expectation": 2,
       "product_quality_defect_durability": 14,
       "return_refund_cancellation_warranty": 10,
@@ -71,6 +71,19 @@
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "littlelifely.com",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-10",
+      "rating": 4,
+      "category": "no_explicit_complaint",
+      "delivery_related": false,
+      "title": "I wanted to believe it wasn’t worth it…",
+      "excerpt": "I wanted to believe it wasn’t worth it but it was. My son has coslept since birth and we needed a little space back. We got him the bundle deal in king single and set it up in our room for now as we like having him nearby. He sleeps at least half the night in it now and we are getting better rest being able to have our bed mostly back. He loves the bed and playing on it. He’s nuts and accident prone and we love the a",
+      "url": "https://www.trustpilot.com/reviews/6b1a20ec88db1f38111a2c2b"
+    },
     {
       "region": "AU",
       "profile": "littlelifely.com",
