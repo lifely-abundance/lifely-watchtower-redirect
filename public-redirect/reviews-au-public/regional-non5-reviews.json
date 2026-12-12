@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-11T06:18:11+00:00",
+  "generated_at": "2026-12-12T06:18:25+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-10",
+    "through": "2026-12-12",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-10",
+    "latest_non5_review": "2026-12-11",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-11T06:18:10Z"
+    "source_checked_at": "2026-12-12T06:18:24Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
