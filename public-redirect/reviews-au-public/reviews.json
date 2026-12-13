@@ -5,7 +5,7 @@
     "label": "Australia only",
     "rule": "Includes only source-attributed Australian reviews. Unknown and non-Australian records are excluded."
   },
-  "last_updated": "2026-12-12T06:18:25Z",
+  "last_updated": "2026-12-13T06:01:50Z",
   "metric_definition": "Captured AU review history only. Scores are calculated from dated, source-attributed Australian reviews and are not global platform scores.",
   "sources": [
     {
@@ -37,18 +37,18 @@
       "label": "Little Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/littlelifely.com",
       "score": 4.79,
-      "total_reviews": 285,
+      "total_reviews": 287,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 285,
+      "history_records": 287,
       "history_first_review_at": "2026-05-18T02:56:25Z",
-      "history_last_review_at": "2026-12-12T04:15:19Z",
+      "history_last_review_at": "2026-12-13T05:34:57Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 285,
+      "region_records": 287,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -8617,12 +8617,12 @@
         "brand": "Little Lifely",
         "platform": "Trustpilot",
         "label": "Little Lifely Trustpilot",
-        "records": 285,
+        "records": 287,
         "first_review_at": "2026-05-18T02:56:25Z",
-        "last_review_at": "2026-12-12T04:15:19Z",
+        "last_review_at": "2026-12-13T05:34:57Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 285,
+        "region_records": 287,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -10250,17 +10250,17 @@
           "start": "2026-12-07",
           "end": "2026-12-13",
           "is_partial": true,
-          "review_count": 18,
-          "average_score": 4.67,
+          "review_count": 20,
+          "average_score": 4.7,
           "stars": {
             "1": 1,
             "2": 0,
             "3": 0,
             "4": 2,
-            "5": 15
+            "5": 17
           },
           "low_star_count": 1,
-          "positive_count": 17,
+          "positive_count": 19,
           "complaint_themes": [
             {
               "theme": "comfort_fit_expectation",
@@ -10282,10 +10282,10 @@
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 7,
-              "share": 41.2,
+              "count": 8,
+              "share": 42.1,
               "previous_count": 5,
-              "delta_vs_previous": 2,
+              "delta_vs_previous": 3,
               "example": {
                 "rating": 5,
                 "date": "2026-12-07T05:29:53Z",
@@ -10297,7 +10297,7 @@
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
               "count": 7,
-              "share": 41.2,
+              "share": 36.8,
               "previous_count": 8,
               "delta_vs_previous": -1,
               "example": {
@@ -10311,7 +10311,7 @@
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
               "count": 2,
-              "share": 11.8,
+              "share": 10.5,
               "previous_count": 3,
               "delta_vs_previous": -1,
               "example": {
@@ -10324,10 +10324,10 @@
             {
               "theme": "other",
               "label": "Other feedback",
-              "count": 1,
-              "share": 5.9,
+              "count": 2,
+              "share": 10.5,
               "previous_count": 2,
-              "delta_vs_previous": -1,
+              "delta_vs_previous": 0,
               "example": {
                 "rating": 5,
                 "date": "2026-12-11T08:30:33Z",
@@ -10911,17 +10911,17 @@
           "start": "2026-12-01",
           "end": "2026-12-31",
           "is_partial": true,
-          "review_count": 35,
-          "average_score": 4.63,
+          "review_count": 37,
+          "average_score": 4.65,
           "stars": {
             "1": 2,
             "2": 0,
             "3": 1,
             "4": 3,
-            "5": 29
+            "5": 31
           },
           "low_star_count": 2,
-          "positive_count": 32,
+          "positive_count": 34,
           "complaint_themes": [
             {
               "theme": "support_response_resolution",
@@ -10959,7 +10959,7 @@
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
               "count": 14,
-              "share": 43.8,
+              "share": 41.2,
               "previous_count": 41,
               "delta_vs_previous": -27,
               "example": {
@@ -10972,10 +10972,10 @@
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 11,
-              "share": 34.4,
+              "count": 12,
+              "share": 35.3,
               "previous_count": 30,
-              "delta_vs_previous": -19,
+              "delta_vs_previous": -18,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T10:34:35Z",
@@ -10987,7 +10987,7 @@
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
               "count": 4,
-              "share": 12.5,
+              "share": 11.8,
               "previous_count": 13,
               "delta_vs_previous": -9,
               "example": {
@@ -11000,10 +11000,10 @@
             {
               "theme": "other",
               "label": "Other feedback",
-              "count": 3,
-              "share": 9.4,
+              "count": 4,
+              "share": 11.8,
               "previous_count": 6,
-              "delta_vs_previous": -3,
+              "delta_vs_previous": -2,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T11:06:35Z",
@@ -11019,7 +11019,7 @@
         {
           "key": "AU",
           "label": "Australia",
-          "records": 285,
+          "records": 287,
           "weekly": [
             {
               "key": "2026-05-18",
@@ -12644,17 +12644,17 @@
               "start": "2026-12-07",
               "end": "2026-12-13",
               "is_partial": true,
-              "review_count": 18,
-              "average_score": 4.67,
+              "review_count": 20,
+              "average_score": 4.7,
               "stars": {
                 "1": 1,
                 "2": 0,
                 "3": 0,
                 "4": 2,
-                "5": 15
+                "5": 17
               },
               "low_star_count": 1,
-              "positive_count": 17,
+              "positive_count": 19,
               "complaint_themes": [
                 {
                   "theme": "comfort_fit_expectation",
@@ -12676,10 +12676,10 @@
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 7,
-                  "share": 41.2,
+                  "count": 8,
+                  "share": 42.1,
                   "previous_count": 5,
-                  "delta_vs_previous": 2,
+                  "delta_vs_previous": 3,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-07T05:29:53Z",
@@ -12691,7 +12691,7 @@
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
                   "count": 7,
-                  "share": 41.2,
+                  "share": 36.8,
                   "previous_count": 8,
                   "delta_vs_previous": -1,
                   "example": {
@@ -12705,7 +12705,7 @@
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
                   "count": 2,
-                  "share": 11.8,
+                  "share": 10.5,
                   "previous_count": 3,
                   "delta_vs_previous": -1,
                   "example": {
@@ -12718,10 +12718,10 @@
                 {
                   "theme": "other",
                   "label": "Other feedback",
-                  "count": 1,
-                  "share": 5.9,
+                  "count": 2,
+                  "share": 10.5,
                   "previous_count": 2,
-                  "delta_vs_previous": -1,
+                  "delta_vs_previous": 0,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-11T08:30:33Z",
@@ -13305,17 +13305,17 @@
               "start": "2026-12-01",
               "end": "2026-12-31",
               "is_partial": true,
-              "review_count": 35,
-              "average_score": 4.63,
+              "review_count": 37,
+              "average_score": 4.65,
               "stars": {
                 "1": 2,
                 "2": 0,
                 "3": 1,
                 "4": 3,
-                "5": 29
+                "5": 31
               },
               "low_star_count": 2,
-              "positive_count": 32,
+              "positive_count": 34,
               "complaint_themes": [
                 {
                   "theme": "support_response_resolution",
@@ -13353,7 +13353,7 @@
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
                   "count": 14,
-                  "share": 43.8,
+                  "share": 41.2,
                   "previous_count": 41,
                   "delta_vs_previous": -27,
                   "example": {
@@ -13366,10 +13366,10 @@
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 11,
-                  "share": 34.4,
+                  "count": 12,
+                  "share": 35.3,
                   "previous_count": 30,
-                  "delta_vs_previous": -19,
+                  "delta_vs_previous": -18,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T10:34:35Z",
@@ -13381,7 +13381,7 @@
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
                   "count": 4,
-                  "share": 12.5,
+                  "share": 11.8,
                   "previous_count": 13,
                   "delta_vs_previous": -9,
                   "example": {
@@ -13394,10 +13394,10 @@
                 {
                   "theme": "other",
                   "label": "Other feedback",
-                  "count": 3,
-                  "share": 9.4,
+                  "count": 4,
+                  "share": 11.8,
                   "previous_count": 6,
-                  "delta_vs_previous": -3,
+                  "delta_vs_previous": -2,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T11:06:35Z",
@@ -39099,12 +39099,12 @@
       "brand": "Little Lifely",
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
-      "records": 285,
+      "records": 287,
       "first_review_at": "2026-05-18T02:56:25Z",
-      "last_review_at": "2026-12-12T04:15:19Z",
+      "last_review_at": "2026-12-13T05:34:57Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 285,
+      "region_records": 287,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
