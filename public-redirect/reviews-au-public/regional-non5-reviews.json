@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-14T06:15:19+00:00",
+  "generated_at": "2026-12-15T06:15:58+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-14",
+    "through": "2026-12-15",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-13",
+    "latest_non5_review": "2026-12-15",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-14T06:15:19Z"
+    "source_checked_at": "2026-12-15T06:15:58Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,22 +44,22 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 164,
+    "reviews": 165,
     "ratings": {
       "1": 73,
       "2": 21,
       "3": 23,
-      "4": 47
+      "4": 48
     },
     "profiles": {
       "lifely.com.au": 131,
-      "littlelifely.com": 33
+      "littlelifely.com": 34
     },
     "categories": {
       "assembly_instructions_hardware": 8,
       "comfort_design_fit_usability": 26,
       "courier_tracking_delivery_handling": 31,
-      "customer_service_communication": 9,
+      "customer_service_communication": 10,
       "damaged_on_arrival": 4,
       "delivery_delay_preorder_stock": 26,
       "no_explicit_complaint": 17,
@@ -71,6 +71,19 @@
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "littlelifely.com",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-15",
+      "rating": 4,
+      "category": "customer_service_communication",
+      "delivery_related": false,
+      "title": "CS & Delivery",
+      "excerpt": "Amazing Customer Service and the delivery came faster than expected - I pre ordered to have by February during Black Friday sales and the bundle I got was here within 2 weeks. I do think price point is a bit high as individual products, when bundled is slightly more affordable but I do wish there were bundles with the airflow pads or the bed came with them in general.",
+      "url": "https://www.trustpilot.com/reviews/6b2068ee8ac9fe3417dc7e5f"
+    },
     {
       "region": "AU",
       "profile": "littlelifely.com",
