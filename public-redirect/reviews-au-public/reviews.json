@@ -5,7 +5,7 @@
     "label": "Australia only",
     "rule": "Includes only source-attributed Australian reviews. Unknown and non-Australian records are excluded."
   },
-  "last_updated": "2026-12-16T06:15:32Z",
+  "last_updated": "2026-12-17T06:02:56Z",
   "metric_definition": "Captured AU review history only. Scores are calculated from dated, source-attributed Australian reviews and are not global platform scores.",
   "sources": [
     {
@@ -37,18 +37,18 @@
       "label": "Little Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/littlelifely.com",
       "score": 4.8,
-      "total_reviews": 300,
+      "total_reviews": 305,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 300,
+      "history_records": 305,
       "history_first_review_at": "2026-05-18T02:56:25Z",
-      "history_last_review_at": "2026-12-16T04:05:30Z",
+      "history_last_review_at": "2026-12-17T03:51:07Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 300,
+      "region_records": 305,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -8687,12 +8687,12 @@
         "brand": "Little Lifely",
         "platform": "Trustpilot",
         "label": "Little Lifely Trustpilot",
-        "records": 300,
+        "records": 305,
         "first_review_at": "2026-05-18T02:56:25Z",
-        "last_review_at": "2026-12-16T04:05:30Z",
+        "last_review_at": "2026-12-17T03:51:07Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 300,
+        "region_records": 305,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -10414,26 +10414,26 @@
           "start": "2026-12-14",
           "end": "2026-12-20",
           "is_partial": true,
-          "review_count": 12,
-          "average_score": 4.92,
+          "review_count": 17,
+          "average_score": 4.88,
           "stars": {
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 1,
-            "5": 11
+            "4": 2,
+            "5": 15
           },
           "low_star_count": 0,
-          "positive_count": 12,
+          "positive_count": 17,
           "complaint_themes": [],
           "positive_themes": [
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 9,
-              "share": 75.0,
+              "count": 10,
+              "share": 58.8,
               "previous_count": 8,
-              "delta_vs_previous": 1,
+              "delta_vs_previous": 2,
               "example": {
                 "rating": 5,
                 "date": "2026-12-14T00:41:02Z",
@@ -10444,10 +10444,10 @@
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 2,
-              "share": 16.7,
+              "count": 5,
+              "share": 29.4,
               "previous_count": 7,
-              "delta_vs_previous": -5,
+              "delta_vs_previous": -2,
               "example": {
                 "rating": 5,
                 "date": "2026-12-15T03:20:13Z",
@@ -10458,10 +10458,10 @@
             {
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
-              "count": 1,
-              "share": 8.3,
+              "count": 2,
+              "share": 11.8,
               "previous_count": 3,
-              "delta_vs_previous": -2,
+              "delta_vs_previous": -1,
               "example": {
                 "rating": 4,
                 "date": "2026-12-15T00:08:47Z",
@@ -11044,17 +11044,17 @@
           "start": "2026-12-01",
           "end": "2026-12-31",
           "is_partial": true,
-          "review_count": 50,
-          "average_score": 4.72,
+          "review_count": 55,
+          "average_score": 4.73,
           "stars": {
             "1": 2,
             "2": 0,
             "3": 1,
-            "4": 4,
-            "5": 43
+            "4": 5,
+            "5": 47
           },
           "low_star_count": 2,
-          "positive_count": 47,
+          "positive_count": 52,
           "complaint_themes": [
             {
               "theme": "support_response_resolution",
@@ -11091,10 +11091,10 @@
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 21,
-              "share": 44.7,
+              "count": 22,
+              "share": 42.3,
               "previous_count": 30,
-              "delta_vs_previous": -9,
+              "delta_vs_previous": -8,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T10:34:35Z",
@@ -11105,10 +11105,10 @@
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 16,
-              "share": 34.0,
+              "count": 19,
+              "share": 36.5,
               "previous_count": 41,
-              "delta_vs_previous": -25,
+              "delta_vs_previous": -22,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T00:48:27Z",
@@ -11119,10 +11119,10 @@
             {
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
-              "count": 6,
-              "share": 12.8,
+              "count": 7,
+              "share": 13.5,
               "previous_count": 13,
-              "delta_vs_previous": -7,
+              "delta_vs_previous": -6,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T04:09:57Z",
@@ -11134,7 +11134,7 @@
               "theme": "other",
               "label": "Other feedback",
               "count": 4,
-              "share": 8.5,
+              "share": 7.7,
               "previous_count": 6,
               "delta_vs_previous": -2,
               "example": {
@@ -11152,7 +11152,7 @@
         {
           "key": "AU",
           "label": "Australia",
-          "records": 300,
+          "records": 305,
           "weekly": [
             {
               "key": "2026-05-18",
@@ -12871,26 +12871,26 @@
               "start": "2026-12-14",
               "end": "2026-12-20",
               "is_partial": true,
-              "review_count": 12,
-              "average_score": 4.92,
+              "review_count": 17,
+              "average_score": 4.88,
               "stars": {
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 1,
-                "5": 11
+                "4": 2,
+                "5": 15
               },
               "low_star_count": 0,
-              "positive_count": 12,
+              "positive_count": 17,
               "complaint_themes": [],
               "positive_themes": [
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 9,
-                  "share": 75.0,
+                  "count": 10,
+                  "share": 58.8,
                   "previous_count": 8,
-                  "delta_vs_previous": 1,
+                  "delta_vs_previous": 2,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-14T00:41:02Z",
@@ -12901,10 +12901,10 @@
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 2,
-                  "share": 16.7,
+                  "count": 5,
+                  "share": 29.4,
                   "previous_count": 7,
-                  "delta_vs_previous": -5,
+                  "delta_vs_previous": -2,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-15T03:20:13Z",
@@ -12915,10 +12915,10 @@
                 {
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
-                  "count": 1,
-                  "share": 8.3,
+                  "count": 2,
+                  "share": 11.8,
                   "previous_count": 3,
-                  "delta_vs_previous": -2,
+                  "delta_vs_previous": -1,
                   "example": {
                     "rating": 4,
                     "date": "2026-12-15T00:08:47Z",
@@ -13501,17 +13501,17 @@
               "start": "2026-12-01",
               "end": "2026-12-31",
               "is_partial": true,
-              "review_count": 50,
-              "average_score": 4.72,
+              "review_count": 55,
+              "average_score": 4.73,
               "stars": {
                 "1": 2,
                 "2": 0,
                 "3": 1,
-                "4": 4,
-                "5": 43
+                "4": 5,
+                "5": 47
               },
               "low_star_count": 2,
-              "positive_count": 47,
+              "positive_count": 52,
               "complaint_themes": [
                 {
                   "theme": "support_response_resolution",
@@ -13548,10 +13548,10 @@
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 21,
-                  "share": 44.7,
+                  "count": 22,
+                  "share": 42.3,
                   "previous_count": 30,
-                  "delta_vs_previous": -9,
+                  "delta_vs_previous": -8,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T10:34:35Z",
@@ -13562,10 +13562,10 @@
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 16,
-                  "share": 34.0,
+                  "count": 19,
+                  "share": 36.5,
                   "previous_count": 41,
-                  "delta_vs_previous": -25,
+                  "delta_vs_previous": -22,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T00:48:27Z",
@@ -13576,10 +13576,10 @@
                 {
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
-                  "count": 6,
-                  "share": 12.8,
+                  "count": 7,
+                  "share": 13.5,
                   "previous_count": 13,
-                  "delta_vs_previous": -7,
+                  "delta_vs_previous": -6,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T04:09:57Z",
@@ -13591,7 +13591,7 @@
                   "theme": "other",
                   "label": "Other feedback",
                   "count": 4,
-                  "share": 8.5,
+                  "share": 7.7,
                   "previous_count": 6,
                   "delta_vs_previous": -2,
                   "example": {
@@ -20439,7 +20439,7 @@
               "example": {
                 "rating": 1,
                 "date": "2026-08-01T18:41:21Z",
-                "text": "ProductReview review by Matthew Been waiting more than a month and the product still hasn’t arrived. It is stuck in processing and they have very little to no communication with us. I have no confidence that it is going to arrive More Lifely 4mo Hi! We'd love to look into this for you. Could you pl…",
+                "text": "ProductReview review by Matthew Been waiting more than a month and the product still hasn’t arrived. It is stuck in processing and they have very little to no communication with us. I have no confidence that it is going to arrive More Lifely 5mo Hi! We'd love to look into this for you. Could you pl…",
                 "url": "https://www.productreview.com.au/listings/lifely"
               },
               "recommended_action": "Tighten proactive ETA communication before customers need to chase, and distinguish preorder delays from courier delays.",
@@ -22969,7 +22969,7 @@
               "example": {
                 "rating": 1,
                 "date": "2026-08-01T18:41:21Z",
-                "text": "ProductReview review by Matthew Been waiting more than a month and the product still hasn’t arrived. It is stuck in processing and they have very little to no communication with us. I have no confidence that it is going to arrive More Lifely 4mo Hi! We'd love to look into this for you. Could you pl…",
+                "text": "ProductReview review by Matthew Been waiting more than a month and the product still hasn’t arrived. It is stuck in processing and they have very little to no communication with us. I have no confidence that it is going to arrive More Lifely 5mo Hi! We'd love to look into this for you. Could you pl…",
                 "url": "https://www.productreview.com.au/listings/lifely"
               },
               "recommended_action": "Tighten proactive ETA communication before customers need to chase, and distinguish preorder delays from courier delays.",
@@ -27978,7 +27978,7 @@
                   "example": {
                     "rating": 1,
                     "date": "2026-08-01T18:41:21Z",
-                    "text": "ProductReview review by Matthew Been waiting more than a month and the product still hasn’t arrived. It is stuck in processing and they have very little to no communication with us. I have no confidence that it is going to arrive More Lifely 4mo Hi! We'd love to look into this for you. Could you pl…",
+                    "text": "ProductReview review by Matthew Been waiting more than a month and the product still hasn’t arrived. It is stuck in processing and they have very little to no communication with us. I have no confidence that it is going to arrive More Lifely 5mo Hi! We'd love to look into this for you. Could you pl…",
                     "url": "https://www.productreview.com.au/listings/lifely"
                   },
                   "recommended_action": "Tighten proactive ETA communication before customers need to chase, and distinguish preorder delays from courier delays.",
@@ -30508,7 +30508,7 @@
                   "example": {
                     "rating": 1,
                     "date": "2026-08-01T18:41:21Z",
-                    "text": "ProductReview review by Matthew Been waiting more than a month and the product still hasn’t arrived. It is stuck in processing and they have very little to no communication with us. I have no confidence that it is going to arrive More Lifely 4mo Hi! We'd love to look into this for you. Could you pl…",
+                    "text": "ProductReview review by Matthew Been waiting more than a month and the product still hasn’t arrived. It is stuck in processing and they have very little to no communication with us. I have no confidence that it is going to arrive More Lifely 5mo Hi! We'd love to look into this for you. Could you pl…",
                     "url": "https://www.productreview.com.au/listings/lifely"
                   },
                   "recommended_action": "Tighten proactive ETA communication before customers need to chase, and distinguish preorder delays from courier delays.",
@@ -39415,12 +39415,12 @@
       "brand": "Little Lifely",
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
-      "records": 300,
+      "records": 305,
       "first_review_at": "2026-05-18T02:56:25Z",
-      "last_review_at": "2026-12-16T04:05:30Z",
+      "last_review_at": "2026-12-17T03:51:07Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 300,
+      "region_records": 305,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },

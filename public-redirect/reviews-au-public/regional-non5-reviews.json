@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-16T06:15:32+00:00",
+  "generated_at": "2026-12-17T06:02:57+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-16",
+    "through": "2026-12-17",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-15",
+    "latest_non5_review": "2026-12-16",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-16T06:15:31Z"
+    "source_checked_at": "2026-12-17T06:02:56Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,16 +44,16 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 165,
+    "reviews": 166,
     "ratings": {
       "1": 73,
       "2": 21,
       "3": 23,
-      "4": 48
+      "4": 49
     },
     "profiles": {
       "lifely.com.au": 131,
-      "littlelifely.com": 34
+      "littlelifely.com": 35
     },
     "categories": {
       "assembly_instructions_hardware": 8,
@@ -64,13 +64,26 @@
       "delivery_delay_preorder_stock": 26,
       "no_explicit_complaint": 17,
       "price_value_expectation": 2,
-      "product_quality_defect_durability": 14,
+      "product_quality_defect_durability": 15,
       "return_refund_cancellation_warranty": 10,
       "website_ordering_payment_promotion": 3,
       "wrong_missing_incomplete_order": 14
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "littlelifely.com",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-16",
+      "rating": 4,
+      "category": "product_quality_defect_durability",
+      "delivery_related": false,
+      "title": "Following some initial issues with my…",
+      "excerpt": "Following some initial issues with my order, everything has now been resolved. I couldn’t fault Craig, the customer service representative I dealt with throughout the process. He was helpful, professional and responsive. I did find some of the company’s internal policies and procedures a little confusing, particularly their preference to send additional furniture replacements rather than provide a full refund of the",
+      "url": "https://www.trustpilot.com/reviews/6b224df3824a1e3dc00f8e1e"
+    },
     {
       "region": "AU",
       "profile": "littlelifely.com",
