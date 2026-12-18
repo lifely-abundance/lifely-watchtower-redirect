@@ -5,7 +5,7 @@
     "label": "Australia only",
     "rule": "Includes only source-attributed Australian reviews. Unknown and non-Australian records are excluded."
   },
-  "last_updated": "2026-12-17T06:02:56Z",
+  "last_updated": "2026-12-18T06:15:36Z",
   "metric_definition": "Captured AU review history only. Scores are calculated from dated, source-attributed Australian reviews and are not global platform scores.",
   "sources": [
     {
@@ -15,18 +15,18 @@
       "label": "Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/lifely.com.au",
       "score": 4.02,
-      "total_reviews": 333,
+      "total_reviews": 335,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 333,
+      "history_records": 335,
       "history_first_review_at": "2026-03-30T03:09:17Z",
-      "history_last_review_at": "2026-12-15T12:31:19Z",
+      "history_last_review_at": "2026-12-17T06:28:06Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 333,
+      "region_records": 335,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -37,18 +37,18 @@
       "label": "Little Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/littlelifely.com",
       "score": 4.8,
-      "total_reviews": 305,
+      "total_reviews": 310,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 305,
+      "history_records": 310,
       "history_first_review_at": "2026-05-18T02:56:25Z",
-      "history_last_review_at": "2026-12-17T03:51:07Z",
+      "history_last_review_at": "2026-12-18T02:13:21Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 305,
+      "region_records": 310,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -128,12 +128,12 @@
         "brand": "Lifely",
         "platform": "Trustpilot",
         "label": "Lifely Trustpilot",
-        "records": 333,
+        "records": 335,
         "first_review_at": "2026-03-30T03:09:17Z",
-        "last_review_at": "2026-12-15T12:31:19Z",
+        "last_review_at": "2026-12-17T06:28:06Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 333,
+        "region_records": 335,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -3258,24 +3258,24 @@
           "start": "2026-12-14",
           "end": "2026-12-20",
           "is_partial": true,
-          "review_count": 1,
-          "average_score": 5.0,
+          "review_count": 3,
+          "average_score": 4.67,
           "stars": {
             "1": 0,
             "2": 0,
             "3": 0,
-            "4": 0,
-            "5": 1
+            "4": 1,
+            "5": 2
           },
           "low_star_count": 0,
-          "positive_count": 1,
+          "positive_count": 3,
           "complaint_themes": [],
           "positive_themes": [
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
               "count": 1,
-              "share": 100.0,
+              "share": 33.3,
               "previous_count": 0,
               "delta_vs_previous": 1,
               "example": {
@@ -3283,6 +3283,35 @@
                 "date": "2026-12-15T12:31:19Z",
                 "text": "Customer service experience I havent receive my product yet, but i have to say my experience with customer service was amazing, i have to say that Craig was very helpful with all my enquiries, good and very quick service, thank you very much 🙏",
                 "url": "https://www.trustpilot.com/reviews/6b2116f7d58692ac55f613b0"
+              }
+            },
+            {
+              "theme": "other",
+              "label": "Other feedback",
+              "count": 1,
+              "share": 33.3,
+              "previous_count": 0,
+              "delta_vs_previous": 1,
+              "example": {
+                "rating": 4,
+                "date": "2026-12-17T06:10:47Z",
+                "text": "I'm generally happy with my purchase I am generally happy with my purchase. The downsides are: I didn't think the colour was accurate to what I had seen on line. It appeared 'greener' in the many images I looked at. Also, the boxes were left at the back of our apartment block outside the wrong apar…",
+                "url": "https://www.trustpilot.com/reviews/6b2360c7f9ecf5c443ad96b4"
+              },
+              "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
+            },
+            {
+              "theme": "easy_setup_conversion",
+              "label": "Easy setup / quick transform",
+              "count": 1,
+              "share": 33.3,
+              "previous_count": 0,
+              "delta_vs_previous": 1,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-17T06:28:06Z",
+                "text": "5 STARS ❤️ Wow! 5 STARS ❤️ Wow!. . We ordered the Work-From-Home desk and not only was it exceptional price (heavily discounted with a free item!) it arrived the following week! So easy to assemble (loved the instructions, laid out easy) it said it needed two people but my husband did it easy. Beau…",
+                "url": "https://www.trustpilot.com/reviews/6b2364d6bb6ca68a07aa5ff8"
               }
             }
           ]
@@ -4358,17 +4387,17 @@
           "start": "2026-12-01",
           "end": "2026-12-31",
           "is_partial": true,
-          "review_count": 3,
-          "average_score": 4.0,
+          "review_count": 5,
+          "average_score": 4.2,
           "stars": {
             "1": 0,
             "2": 1,
             "3": 0,
-            "4": 0,
-            "5": 2
+            "4": 1,
+            "5": 3
           },
           "low_star_count": 1,
-          "positive_count": 2,
+          "positive_count": 4,
           "complaint_themes": [
             {
               "theme": "damage_fault_quality",
@@ -4391,7 +4420,7 @@
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
               "count": 2,
-              "share": 100.0,
+              "share": 50.0,
               "previous_count": 5,
               "delta_vs_previous": -3,
               "example": {
@@ -4399,6 +4428,35 @@
                 "date": "2026-12-01T03:05:33Z",
                 "text": "Great customer service We have been looking for the right bed for our son and we found the Lifely bed which we all loved. We took advantage of the black Friday sales and ordered the one we wanted as it showed as in stock. After an issue at checkout when the discounts didn’t work, I emailed the cust…",
                 "url": "https://www.trustpilot.com/reviews/6b0e1d5ddc448ce4c597f193"
+              }
+            },
+            {
+              "theme": "other",
+              "label": "Other feedback",
+              "count": 1,
+              "share": 25.0,
+              "previous_count": 0,
+              "delta_vs_previous": 1,
+              "example": {
+                "rating": 4,
+                "date": "2026-12-17T06:10:47Z",
+                "text": "I'm generally happy with my purchase I am generally happy with my purchase. The downsides are: I didn't think the colour was accurate to what I had seen on line. It appeared 'greener' in the many images I looked at. Also, the boxes were left at the back of our apartment block outside the wrong apar…",
+                "url": "https://www.trustpilot.com/reviews/6b2360c7f9ecf5c443ad96b4"
+              },
+              "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
+            },
+            {
+              "theme": "easy_setup_conversion",
+              "label": "Easy setup / quick transform",
+              "count": 1,
+              "share": 25.0,
+              "previous_count": 2,
+              "delta_vs_previous": -1,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-17T06:28:06Z",
+                "text": "5 STARS ❤️ Wow! 5 STARS ❤️ Wow!. . We ordered the Work-From-Home desk and not only was it exceptional price (heavily discounted with a free item!) it arrived the following week! So easy to assemble (loved the instructions, laid out easy) it said it needed two people but my husband did it easy. Beau…",
+                "url": "https://www.trustpilot.com/reviews/6b2364d6bb6ca68a07aa5ff8"
               }
             }
           ]
@@ -4408,7 +4466,7 @@
         {
           "key": "AU",
           "label": "Australia",
-          "records": 333,
+          "records": 335,
           "weekly": [
             {
               "key": "2026-03-30",
@@ -7530,24 +7588,24 @@
               "start": "2026-12-14",
               "end": "2026-12-20",
               "is_partial": true,
-              "review_count": 1,
-              "average_score": 5.0,
+              "review_count": 3,
+              "average_score": 4.67,
               "stars": {
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 0,
-                "5": 1
+                "4": 1,
+                "5": 2
               },
               "low_star_count": 0,
-              "positive_count": 1,
+              "positive_count": 3,
               "complaint_themes": [],
               "positive_themes": [
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
                   "count": 1,
-                  "share": 100.0,
+                  "share": 33.3,
                   "previous_count": 0,
                   "delta_vs_previous": 1,
                   "example": {
@@ -7555,6 +7613,35 @@
                     "date": "2026-12-15T12:31:19Z",
                     "text": "Customer service experience I havent receive my product yet, but i have to say my experience with customer service was amazing, i have to say that Craig was very helpful with all my enquiries, good and very quick service, thank you very much 🙏",
                     "url": "https://www.trustpilot.com/reviews/6b2116f7d58692ac55f613b0"
+                  }
+                },
+                {
+                  "theme": "other",
+                  "label": "Other feedback",
+                  "count": 1,
+                  "share": 33.3,
+                  "previous_count": 0,
+                  "delta_vs_previous": 1,
+                  "example": {
+                    "rating": 4,
+                    "date": "2026-12-17T06:10:47Z",
+                    "text": "I'm generally happy with my purchase I am generally happy with my purchase. The downsides are: I didn't think the colour was accurate to what I had seen on line. It appeared 'greener' in the many images I looked at. Also, the boxes were left at the back of our apartment block outside the wrong apar…",
+                    "url": "https://www.trustpilot.com/reviews/6b2360c7f9ecf5c443ad96b4"
+                  },
+                  "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
+                },
+                {
+                  "theme": "easy_setup_conversion",
+                  "label": "Easy setup / quick transform",
+                  "count": 1,
+                  "share": 33.3,
+                  "previous_count": 0,
+                  "delta_vs_previous": 1,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-17T06:28:06Z",
+                    "text": "5 STARS ❤️ Wow! 5 STARS ❤️ Wow!. . We ordered the Work-From-Home desk and not only was it exceptional price (heavily discounted with a free item!) it arrived the following week! So easy to assemble (loved the instructions, laid out easy) it said it needed two people but my husband did it easy. Beau…",
+                    "url": "https://www.trustpilot.com/reviews/6b2364d6bb6ca68a07aa5ff8"
                   }
                 }
               ]
@@ -8630,17 +8717,17 @@
               "start": "2026-12-01",
               "end": "2026-12-31",
               "is_partial": true,
-              "review_count": 3,
-              "average_score": 4.0,
+              "review_count": 5,
+              "average_score": 4.2,
               "stars": {
                 "1": 0,
                 "2": 1,
                 "3": 0,
-                "4": 0,
-                "5": 2
+                "4": 1,
+                "5": 3
               },
               "low_star_count": 1,
-              "positive_count": 2,
+              "positive_count": 4,
               "complaint_themes": [
                 {
                   "theme": "damage_fault_quality",
@@ -8663,7 +8750,7 @@
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
                   "count": 2,
-                  "share": 100.0,
+                  "share": 50.0,
                   "previous_count": 5,
                   "delta_vs_previous": -3,
                   "example": {
@@ -8671,6 +8758,35 @@
                     "date": "2026-12-01T03:05:33Z",
                     "text": "Great customer service We have been looking for the right bed for our son and we found the Lifely bed which we all loved. We took advantage of the black Friday sales and ordered the one we wanted as it showed as in stock. After an issue at checkout when the discounts didn’t work, I emailed the cust…",
                     "url": "https://www.trustpilot.com/reviews/6b0e1d5ddc448ce4c597f193"
+                  }
+                },
+                {
+                  "theme": "other",
+                  "label": "Other feedback",
+                  "count": 1,
+                  "share": 25.0,
+                  "previous_count": 0,
+                  "delta_vs_previous": 1,
+                  "example": {
+                    "rating": 4,
+                    "date": "2026-12-17T06:10:47Z",
+                    "text": "I'm generally happy with my purchase I am generally happy with my purchase. The downsides are: I didn't think the colour was accurate to what I had seen on line. It appeared 'greener' in the many images I looked at. Also, the boxes were left at the back of our apartment block outside the wrong apar…",
+                    "url": "https://www.trustpilot.com/reviews/6b2360c7f9ecf5c443ad96b4"
+                  },
+                  "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
+                },
+                {
+                  "theme": "easy_setup_conversion",
+                  "label": "Easy setup / quick transform",
+                  "count": 1,
+                  "share": 25.0,
+                  "previous_count": 2,
+                  "delta_vs_previous": -1,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-17T06:28:06Z",
+                    "text": "5 STARS ❤️ Wow! 5 STARS ❤️ Wow!. . We ordered the Work-From-Home desk and not only was it exceptional price (heavily discounted with a free item!) it arrived the following week! So easy to assemble (loved the instructions, laid out easy) it said it needed two people but my husband did it easy. Beau…",
+                    "url": "https://www.trustpilot.com/reviews/6b2364d6bb6ca68a07aa5ff8"
                   }
                 }
               ]
@@ -8687,12 +8803,12 @@
         "brand": "Little Lifely",
         "platform": "Trustpilot",
         "label": "Little Lifely Trustpilot",
-        "records": 305,
+        "records": 310,
         "first_review_at": "2026-05-18T02:56:25Z",
-        "last_review_at": "2026-12-17T03:51:07Z",
+        "last_review_at": "2026-12-18T02:13:21Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 305,
+        "region_records": 310,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -10414,26 +10530,26 @@
           "start": "2026-12-14",
           "end": "2026-12-20",
           "is_partial": true,
-          "review_count": 17,
-          "average_score": 4.88,
+          "review_count": 22,
+          "average_score": 4.91,
           "stars": {
             "1": 0,
             "2": 0,
             "3": 0,
             "4": 2,
-            "5": 15
+            "5": 20
           },
           "low_star_count": 0,
-          "positive_count": 17,
+          "positive_count": 22,
           "complaint_themes": [],
           "positive_themes": [
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 10,
-              "share": 58.8,
+              "count": 12,
+              "share": 54.5,
               "previous_count": 8,
-              "delta_vs_previous": 2,
+              "delta_vs_previous": 4,
               "example": {
                 "rating": 5,
                 "date": "2026-12-14T00:41:02Z",
@@ -10444,10 +10560,10 @@
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 5,
-              "share": 29.4,
+              "count": 7,
+              "share": 31.8,
               "previous_count": 7,
-              "delta_vs_previous": -2,
+              "delta_vs_previous": 0,
               "example": {
                 "rating": 5,
                 "date": "2026-12-15T03:20:13Z",
@@ -10459,7 +10575,7 @@
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
               "count": 2,
-              "share": 11.8,
+              "share": 9.1,
               "previous_count": 3,
               "delta_vs_previous": -1,
               "example": {
@@ -10468,6 +10584,21 @@
                 "text": "CS & Delivery Amazing Customer Service and the delivery came faster than expected - I pre ordered to have by February during Black Friday sales and the bundle I got was here within 2 weeks. I do think price point is a bit high as individual products, when bundled is slightly more affordable but I d…",
                 "url": "https://www.trustpilot.com/reviews/6b2068ee8ac9fe3417dc7e5f"
               }
+            },
+            {
+              "theme": "other",
+              "label": "Other feedback",
+              "count": 1,
+              "share": 4.5,
+              "previous_count": 2,
+              "delta_vs_previous": -1,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-18T01:52:24Z",
+                "text": "I ordered the little lifely double bed I ordered the little lifely double bed, and upon unpacking realised it was too big for my daughters room. I contacted little lifely and they arranged an exchange straight away, it was so seamless!",
+                "url": "https://www.trustpilot.com/reviews/6b2475b8479eeef394285757"
+              },
+              "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
             }
           ]
         }
@@ -11044,17 +11175,17 @@
           "start": "2026-12-01",
           "end": "2026-12-31",
           "is_partial": true,
-          "review_count": 55,
-          "average_score": 4.73,
+          "review_count": 60,
+          "average_score": 4.75,
           "stars": {
             "1": 2,
             "2": 0,
             "3": 1,
             "4": 5,
-            "5": 47
+            "5": 52
           },
           "low_star_count": 2,
-          "positive_count": 52,
+          "positive_count": 57,
           "complaint_themes": [
             {
               "theme": "support_response_resolution",
@@ -11091,10 +11222,10 @@
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 22,
-              "share": 42.3,
+              "count": 24,
+              "share": 42.1,
               "previous_count": 30,
-              "delta_vs_previous": -8,
+              "delta_vs_previous": -6,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T10:34:35Z",
@@ -11105,10 +11236,10 @@
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 19,
-              "share": 36.5,
+              "count": 21,
+              "share": 36.8,
               "previous_count": 41,
-              "delta_vs_previous": -22,
+              "delta_vs_previous": -20,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T00:48:27Z",
@@ -11120,7 +11251,7 @@
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
               "count": 7,
-              "share": 13.5,
+              "share": 12.3,
               "previous_count": 13,
               "delta_vs_previous": -6,
               "example": {
@@ -11133,10 +11264,10 @@
             {
               "theme": "other",
               "label": "Other feedback",
-              "count": 4,
-              "share": 7.7,
+              "count": 5,
+              "share": 8.8,
               "previous_count": 6,
-              "delta_vs_previous": -2,
+              "delta_vs_previous": -1,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T11:06:35Z",
@@ -11152,7 +11283,7 @@
         {
           "key": "AU",
           "label": "Australia",
-          "records": 305,
+          "records": 310,
           "weekly": [
             {
               "key": "2026-05-18",
@@ -12871,26 +13002,26 @@
               "start": "2026-12-14",
               "end": "2026-12-20",
               "is_partial": true,
-              "review_count": 17,
-              "average_score": 4.88,
+              "review_count": 22,
+              "average_score": 4.91,
               "stars": {
                 "1": 0,
                 "2": 0,
                 "3": 0,
                 "4": 2,
-                "5": 15
+                "5": 20
               },
               "low_star_count": 0,
-              "positive_count": 17,
+              "positive_count": 22,
               "complaint_themes": [],
               "positive_themes": [
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 10,
-                  "share": 58.8,
+                  "count": 12,
+                  "share": 54.5,
                   "previous_count": 8,
-                  "delta_vs_previous": 2,
+                  "delta_vs_previous": 4,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-14T00:41:02Z",
@@ -12901,10 +13032,10 @@
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 5,
-                  "share": 29.4,
+                  "count": 7,
+                  "share": 31.8,
                   "previous_count": 7,
-                  "delta_vs_previous": -2,
+                  "delta_vs_previous": 0,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-15T03:20:13Z",
@@ -12916,7 +13047,7 @@
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
                   "count": 2,
-                  "share": 11.8,
+                  "share": 9.1,
                   "previous_count": 3,
                   "delta_vs_previous": -1,
                   "example": {
@@ -12925,6 +13056,21 @@
                     "text": "CS & Delivery Amazing Customer Service and the delivery came faster than expected - I pre ordered to have by February during Black Friday sales and the bundle I got was here within 2 weeks. I do think price point is a bit high as individual products, when bundled is slightly more affordable but I d…",
                     "url": "https://www.trustpilot.com/reviews/6b2068ee8ac9fe3417dc7e5f"
                   }
+                },
+                {
+                  "theme": "other",
+                  "label": "Other feedback",
+                  "count": 1,
+                  "share": 4.5,
+                  "previous_count": 2,
+                  "delta_vs_previous": -1,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-18T01:52:24Z",
+                    "text": "I ordered the little lifely double bed I ordered the little lifely double bed, and upon unpacking realised it was too big for my daughters room. I contacted little lifely and they arranged an exchange straight away, it was so seamless!",
+                    "url": "https://www.trustpilot.com/reviews/6b2475b8479eeef394285757"
+                  },
+                  "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
                 }
               ]
             }
@@ -13501,17 +13647,17 @@
               "start": "2026-12-01",
               "end": "2026-12-31",
               "is_partial": true,
-              "review_count": 55,
-              "average_score": 4.73,
+              "review_count": 60,
+              "average_score": 4.75,
               "stars": {
                 "1": 2,
                 "2": 0,
                 "3": 1,
                 "4": 5,
-                "5": 47
+                "5": 52
               },
               "low_star_count": 2,
-              "positive_count": 52,
+              "positive_count": 57,
               "complaint_themes": [
                 {
                   "theme": "support_response_resolution",
@@ -13548,10 +13694,10 @@
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 22,
-                  "share": 42.3,
+                  "count": 24,
+                  "share": 42.1,
                   "previous_count": 30,
-                  "delta_vs_previous": -8,
+                  "delta_vs_previous": -6,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T10:34:35Z",
@@ -13562,10 +13708,10 @@
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 19,
-                  "share": 36.5,
+                  "count": 21,
+                  "share": 36.8,
                   "previous_count": 41,
-                  "delta_vs_previous": -22,
+                  "delta_vs_previous": -20,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T00:48:27Z",
@@ -13577,7 +13723,7 @@
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
                   "count": 7,
-                  "share": 13.5,
+                  "share": 12.3,
                   "previous_count": 13,
                   "delta_vs_previous": -6,
                   "example": {
@@ -13590,10 +13736,10 @@
                 {
                   "theme": "other",
                   "label": "Other feedback",
-                  "count": 4,
-                  "share": 7.7,
+                  "count": 5,
+                  "share": 8.8,
                   "previous_count": 6,
-                  "delta_vs_previous": -2,
+                  "delta_vs_previous": -1,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T11:06:35Z",
@@ -39402,12 +39548,12 @@
       "brand": "Lifely",
       "platform": "Trustpilot",
       "label": "Lifely Trustpilot",
-      "records": 333,
+      "records": 335,
       "first_review_at": "2026-03-30T03:09:17Z",
-      "last_review_at": "2026-12-15T12:31:19Z",
+      "last_review_at": "2026-12-17T06:28:06Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 333,
+      "region_records": 335,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -39415,12 +39561,12 @@
       "brand": "Little Lifely",
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
-      "records": 305,
+      "records": 310,
       "first_review_at": "2026-05-18T02:56:25Z",
-      "last_review_at": "2026-12-17T03:51:07Z",
+      "last_review_at": "2026-12-18T02:13:21Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 305,
+      "region_records": 310,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },

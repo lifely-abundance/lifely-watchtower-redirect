@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-17T06:02:57+00:00",
+  "generated_at": "2026-12-18T06:15:36+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-17",
+    "through": "2026-12-18",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-16",
+    "latest_non5_review": "2026-12-17",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-17T06:02:56Z"
+    "source_checked_at": "2026-12-18T06:15:36Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,15 +44,15 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 166,
+    "reviews": 167,
     "ratings": {
       "1": 73,
       "2": 21,
       "3": 23,
-      "4": 49
+      "4": 50
     },
     "profiles": {
-      "lifely.com.au": 131,
+      "lifely.com.au": 132,
       "littlelifely.com": 35
     },
     "categories": {
@@ -62,7 +62,7 @@
       "customer_service_communication": 10,
       "damaged_on_arrival": 4,
       "delivery_delay_preorder_stock": 26,
-      "no_explicit_complaint": 17,
+      "no_explicit_complaint": 18,
       "price_value_expectation": 2,
       "product_quality_defect_durability": 15,
       "return_refund_cancellation_warranty": 10,
@@ -71,6 +71,19 @@
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "lifely.com.au",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-17",
+      "rating": 4,
+      "category": "no_explicit_complaint",
+      "delivery_related": false,
+      "title": "I'm generally happy with my purchase",
+      "excerpt": "I am generally happy with my purchase. The downsides are: I didn't think the colour was accurate to what I had seen on line. It appeared 'greener' in the many images I looked at. Also, the boxes were left at the back of our apartment block outside the wrong apartment and not in the front foyer which not only annoyed my neighbours but made it extremely difficult to get it up the back stairs - which are far narrower th",
+      "url": "https://www.trustpilot.com/reviews/6b2360c7f9ecf5c443ad96b4"
+    },
     {
       "region": "AU",
       "profile": "littlelifely.com",
