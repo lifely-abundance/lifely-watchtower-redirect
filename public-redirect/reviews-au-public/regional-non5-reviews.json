@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-19T06:01:36+00:00",
+  "generated_at": "2026-12-20T06:02:53+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-19",
+    "through": "2026-12-20",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-17",
+    "latest_non5_review": "2026-12-19",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-19T06:01:35Z"
+    "source_checked_at": "2026-12-20T06:02:52Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,16 +44,16 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 167,
+    "reviews": 168,
     "ratings": {
       "1": 73,
       "2": 21,
       "3": 23,
-      "4": 50
+      "4": 51
     },
     "profiles": {
       "lifely.com.au": 132,
-      "littlelifely.com": 35
+      "littlelifely.com": 36
     },
     "categories": {
       "assembly_instructions_hardware": 8,
@@ -61,7 +61,7 @@
       "courier_tracking_delivery_handling": 31,
       "customer_service_communication": 10,
       "damaged_on_arrival": 4,
-      "delivery_delay_preorder_stock": 26,
+      "delivery_delay_preorder_stock": 27,
       "no_explicit_complaint": 18,
       "price_value_expectation": 2,
       "product_quality_defect_durability": 15,
@@ -71,6 +71,19 @@
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "littlelifely.com",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-19",
+      "rating": 4,
+      "category": "delivery_delay_preorder_stock",
+      "delivery_related": true,
+      "title": "Wrong colour",
+      "excerpt": "Got delivered the wrong colour but was quickly resolved by Christine and the result is the correct one being sent. Still waiting for it. Hoping it arrives before XMAS. Very happy with response to email indicating error and how quick it was.",
+      "url": "https://www.trustpilot.com/reviews/6b26331e13b2a98fc8817467"
+    },
     {
       "region": "AU",
       "profile": "lifely.com.au",
