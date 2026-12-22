@@ -5,7 +5,7 @@
     "label": "Australia only",
     "rule": "Includes only source-attributed Australian reviews. Unknown and non-Australian records are excluded."
   },
-  "last_updated": "2026-12-20T06:02:53Z",
+  "last_updated": "2026-12-22T06:15:35Z",
   "metric_definition": "Captured AU review history only. Scores are calculated from dated, source-attributed Australian reviews and are not global platform scores.",
   "sources": [
     {
@@ -36,19 +36,19 @@
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
       "url": "https://www.trustpilot.com/review/littlelifely.com",
-      "score": 4.8,
-      "total_reviews": 320,
+      "score": 4.81,
+      "total_reviews": 325,
       "score_delta": null,
       "review_delta": null,
       "to_next_0_1_est_reviews": null,
       "source_note": "Captured Australian review history only.",
       "color": "#00a76f",
-      "history_records": 320,
+      "history_records": 325,
       "history_first_review_at": "2026-05-18T02:56:25Z",
-      "history_last_review_at": "2026-12-20T03:05:45Z",
+      "history_last_review_at": "2026-12-22T06:04:20Z",
       "history_method": "AU-only derivative of the verified Watchtower review history",
       "history_limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 320,
+      "region_records": 325,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
@@ -3257,7 +3257,7 @@
           "label": "14 Dec–20 Dec 2026",
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "is_partial": true,
+          "is_partial": false,
           "review_count": 3,
           "average_score": 4.67,
           "stars": {
@@ -3315,6 +3315,26 @@
               }
             }
           ]
+        },
+        {
+          "key": "2026-12-21",
+          "label": "21 Dec–27 Dec 2026",
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "is_partial": true,
+          "review_count": 0,
+          "average_score": null,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "low_star_count": 0,
+          "positive_count": 0,
+          "complaint_themes": [],
+          "positive_themes": []
         }
       ],
       "monthly": [
@@ -7587,7 +7607,7 @@
               "label": "14 Dec–20 Dec 2026",
               "start": "2026-12-14",
               "end": "2026-12-20",
-              "is_partial": true,
+              "is_partial": false,
               "review_count": 3,
               "average_score": 4.67,
               "stars": {
@@ -7645,6 +7665,26 @@
                   }
                 }
               ]
+            },
+            {
+              "key": "2026-12-21",
+              "label": "21 Dec–27 Dec 2026",
+              "start": "2026-12-21",
+              "end": "2026-12-27",
+              "is_partial": true,
+              "review_count": 0,
+              "average_score": null,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              },
+              "low_star_count": 0,
+              "positive_count": 0,
+              "complaint_themes": [],
+              "positive_themes": []
             }
           ],
           "monthly": [
@@ -8803,12 +8843,12 @@
         "brand": "Little Lifely",
         "platform": "Trustpilot",
         "label": "Little Lifely Trustpilot",
-        "records": 320,
+        "records": 325,
         "first_review_at": "2026-05-18T02:56:25Z",
-        "last_review_at": "2026-12-20T03:05:45Z",
+        "last_review_at": "2026-12-22T06:04:20Z",
         "method": "AU-only derivative of the verified Watchtower review history",
         "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-        "region_records": 320,
+        "region_records": 325,
         "region_unavailable_records": 0,
         "region_source": "Public reviewer country supplied by Trustpilot."
       },
@@ -10529,27 +10569,27 @@
           "label": "14 Dec–20 Dec 2026",
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "is_partial": true,
-          "review_count": 32,
+          "is_partial": false,
+          "review_count": 34,
           "average_score": 4.91,
           "stars": {
             "1": 0,
             "2": 0,
             "3": 0,
             "4": 3,
-            "5": 29
+            "5": 31
           },
           "low_star_count": 0,
-          "positive_count": 32,
+          "positive_count": 34,
           "complaint_themes": [],
           "positive_themes": [
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 18,
-              "share": 56.2,
+              "count": 19,
+              "share": 55.9,
               "previous_count": 8,
-              "delta_vs_previous": 10,
+              "delta_vs_previous": 11,
               "example": {
                 "rating": 5,
                 "date": "2026-12-14T00:41:02Z",
@@ -10560,10 +10600,10 @@
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 9,
-              "share": 28.1,
+              "count": 10,
+              "share": 29.4,
               "previous_count": 7,
-              "delta_vs_previous": 2,
+              "delta_vs_previous": 3,
               "example": {
                 "rating": 5,
                 "date": "2026-12-15T03:20:13Z",
@@ -10575,7 +10615,7 @@
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
               "count": 4,
-              "share": 12.5,
+              "share": 11.8,
               "previous_count": 3,
               "delta_vs_previous": 1,
               "example": {
@@ -10589,7 +10629,7 @@
               "theme": "other",
               "label": "Other feedback",
               "count": 1,
-              "share": 3.1,
+              "share": 2.9,
               "previous_count": 2,
               "delta_vs_previous": -1,
               "example": {
@@ -10599,6 +10639,70 @@
                 "url": "https://www.trustpilot.com/reviews/6b2475b8479eeef394285757"
               },
               "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
+            }
+          ]
+        },
+        {
+          "key": "2026-12-21",
+          "label": "21 Dec–27 Dec 2026",
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "is_partial": true,
+          "review_count": 3,
+          "average_score": 5.0,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 3
+          },
+          "low_star_count": 0,
+          "positive_count": 3,
+          "complaint_themes": [],
+          "positive_themes": [
+            {
+              "theme": "other",
+              "label": "Other feedback",
+              "count": 1,
+              "share": 33.3,
+              "previous_count": 1,
+              "delta_vs_previous": 0,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-21T01:04:14Z",
+                "text": "My experience was made very pleasant by. My experience was made very pleasant by one particular person by the name of Christine. She was so professional with helping me with my situation. Can't rate her high enough. I now have 4 mattresses from them and everyone comments how comfy they are that sle…",
+                "url": "https://www.trustpilot.com/reviews/6b285eee720656878b46c453"
+              },
+              "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
+            },
+            {
+              "theme": "service_recovery",
+              "label": "Helpful service / recovery",
+              "count": 1,
+              "share": 33.3,
+              "previous_count": 19,
+              "delta_vs_previous": -18,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-22T03:20:29Z",
+                "text": "Helpful support when I needed to make a… Helpful support when I needed to make a change to my order",
+                "url": "https://www.trustpilot.com/reviews/6b29d05df7983f6f50108ad0"
+              }
+            },
+            {
+              "theme": "comfort_product_love",
+              "label": "Comfort and product feel",
+              "count": 1,
+              "share": 33.3,
+              "previous_count": 10,
+              "delta_vs_previous": -9,
+              "example": {
+                "rating": 5,
+                "date": "2026-12-22T06:04:20Z",
+                "text": "I’ve just transitioned my toddler into… I’ve just transitioned my toddler into the king single little lifely bed and she absolutely LOVES it. Such a great bed for little climbers, safe and super comfortable (also for a mum who loves a snuggle in bed with her little girl) Already recommended to plen…",
+                "url": "https://www.trustpilot.com/reviews/6b29f6c480dbc78a11b282a9"
+              }
             }
           ]
         }
@@ -11175,17 +11279,17 @@
           "start": "2026-12-01",
           "end": "2026-12-31",
           "is_partial": true,
-          "review_count": 70,
-          "average_score": 4.77,
+          "review_count": 75,
+          "average_score": 4.79,
           "stars": {
             "1": 2,
             "2": 0,
             "3": 1,
             "4": 6,
-            "5": 61
+            "5": 66
           },
           "low_star_count": 2,
-          "positive_count": 67,
+          "positive_count": 72,
           "complaint_themes": [
             {
               "theme": "support_response_resolution",
@@ -11222,10 +11326,10 @@
             {
               "theme": "service_recovery",
               "label": "Helpful service / recovery",
-              "count": 30,
-              "share": 44.8,
+              "count": 32,
+              "share": 44.4,
               "previous_count": 30,
-              "delta_vs_previous": 0,
+              "delta_vs_previous": 2,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T10:34:35Z",
@@ -11236,10 +11340,10 @@
             {
               "theme": "comfort_product_love",
               "label": "Comfort and product feel",
-              "count": 23,
-              "share": 34.3,
+              "count": 25,
+              "share": 34.7,
               "previous_count": 41,
-              "delta_vs_previous": -18,
+              "delta_vs_previous": -16,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T00:48:27Z",
@@ -11251,7 +11355,7 @@
               "theme": "shipping_positive",
               "label": "Fast or clear delivery",
               "count": 9,
-              "share": 13.4,
+              "share": 12.5,
               "previous_count": 13,
               "delta_vs_previous": -4,
               "example": {
@@ -11264,10 +11368,10 @@
             {
               "theme": "other",
               "label": "Other feedback",
-              "count": 5,
-              "share": 7.5,
+              "count": 6,
+              "share": 8.3,
               "previous_count": 6,
-              "delta_vs_previous": -1,
+              "delta_vs_previous": 0,
               "example": {
                 "rating": 5,
                 "date": "2026-12-01T11:06:35Z",
@@ -11283,7 +11387,7 @@
         {
           "key": "AU",
           "label": "Australia",
-          "records": 320,
+          "records": 325,
           "weekly": [
             {
               "key": "2026-05-18",
@@ -13001,27 +13105,27 @@
               "label": "14 Dec–20 Dec 2026",
               "start": "2026-12-14",
               "end": "2026-12-20",
-              "is_partial": true,
-              "review_count": 32,
+              "is_partial": false,
+              "review_count": 34,
               "average_score": 4.91,
               "stars": {
                 "1": 0,
                 "2": 0,
                 "3": 0,
                 "4": 3,
-                "5": 29
+                "5": 31
               },
               "low_star_count": 0,
-              "positive_count": 32,
+              "positive_count": 34,
               "complaint_themes": [],
               "positive_themes": [
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 18,
-                  "share": 56.2,
+                  "count": 19,
+                  "share": 55.9,
                   "previous_count": 8,
-                  "delta_vs_previous": 10,
+                  "delta_vs_previous": 11,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-14T00:41:02Z",
@@ -13032,10 +13136,10 @@
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 9,
-                  "share": 28.1,
+                  "count": 10,
+                  "share": 29.4,
                   "previous_count": 7,
-                  "delta_vs_previous": 2,
+                  "delta_vs_previous": 3,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-15T03:20:13Z",
@@ -13047,7 +13151,7 @@
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
                   "count": 4,
-                  "share": 12.5,
+                  "share": 11.8,
                   "previous_count": 3,
                   "delta_vs_previous": 1,
                   "example": {
@@ -13061,7 +13165,7 @@
                   "theme": "other",
                   "label": "Other feedback",
                   "count": 1,
-                  "share": 3.1,
+                  "share": 2.9,
                   "previous_count": 2,
                   "delta_vs_previous": -1,
                   "example": {
@@ -13071,6 +13175,70 @@
                     "url": "https://www.trustpilot.com/reviews/6b2475b8479eeef394285757"
                   },
                   "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
+                }
+              ]
+            },
+            {
+              "key": "2026-12-21",
+              "label": "21 Dec–27 Dec 2026",
+              "start": "2026-12-21",
+              "end": "2026-12-27",
+              "is_partial": true,
+              "review_count": 3,
+              "average_score": 5.0,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 3
+              },
+              "low_star_count": 0,
+              "positive_count": 3,
+              "complaint_themes": [],
+              "positive_themes": [
+                {
+                  "theme": "other",
+                  "label": "Other feedback",
+                  "count": 1,
+                  "share": 33.3,
+                  "previous_count": 1,
+                  "delta_vs_previous": 0,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-21T01:04:14Z",
+                    "text": "My experience was made very pleasant by. My experience was made very pleasant by one particular person by the name of Christine. She was so professional with helping me with my situation. Can't rate her high enough. I now have 4 mattresses from them and everyone comments how comfy they are that sle…",
+                    "url": "https://www.trustpilot.com/reviews/6b285eee720656878b46c453"
+                  },
+                  "recommended_action": "Review the underlying comments and create a new recurring theme if this pattern repeats."
+                },
+                {
+                  "theme": "service_recovery",
+                  "label": "Helpful service / recovery",
+                  "count": 1,
+                  "share": 33.3,
+                  "previous_count": 19,
+                  "delta_vs_previous": -18,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-22T03:20:29Z",
+                    "text": "Helpful support when I needed to make a… Helpful support when I needed to make a change to my order",
+                    "url": "https://www.trustpilot.com/reviews/6b29d05df7983f6f50108ad0"
+                  }
+                },
+                {
+                  "theme": "comfort_product_love",
+                  "label": "Comfort and product feel",
+                  "count": 1,
+                  "share": 33.3,
+                  "previous_count": 10,
+                  "delta_vs_previous": -9,
+                  "example": {
+                    "rating": 5,
+                    "date": "2026-12-22T06:04:20Z",
+                    "text": "I’ve just transitioned my toddler into… I’ve just transitioned my toddler into the king single little lifely bed and she absolutely LOVES it. Such a great bed for little climbers, safe and super comfortable (also for a mum who loves a snuggle in bed with her little girl) Already recommended to plen…",
+                    "url": "https://www.trustpilot.com/reviews/6b29f6c480dbc78a11b282a9"
+                  }
                 }
               ]
             }
@@ -13647,17 +13815,17 @@
               "start": "2026-12-01",
               "end": "2026-12-31",
               "is_partial": true,
-              "review_count": 70,
-              "average_score": 4.77,
+              "review_count": 75,
+              "average_score": 4.79,
               "stars": {
                 "1": 2,
                 "2": 0,
                 "3": 1,
                 "4": 6,
-                "5": 61
+                "5": 66
               },
               "low_star_count": 2,
-              "positive_count": 67,
+              "positive_count": 72,
               "complaint_themes": [
                 {
                   "theme": "support_response_resolution",
@@ -13694,10 +13862,10 @@
                 {
                   "theme": "service_recovery",
                   "label": "Helpful service / recovery",
-                  "count": 30,
-                  "share": 44.8,
+                  "count": 32,
+                  "share": 44.4,
                   "previous_count": 30,
-                  "delta_vs_previous": 0,
+                  "delta_vs_previous": 2,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T10:34:35Z",
@@ -13708,10 +13876,10 @@
                 {
                   "theme": "comfort_product_love",
                   "label": "Comfort and product feel",
-                  "count": 23,
-                  "share": 34.3,
+                  "count": 25,
+                  "share": 34.7,
                   "previous_count": 41,
-                  "delta_vs_previous": -18,
+                  "delta_vs_previous": -16,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T00:48:27Z",
@@ -13723,7 +13891,7 @@
                   "theme": "shipping_positive",
                   "label": "Fast or clear delivery",
                   "count": 9,
-                  "share": 13.4,
+                  "share": 12.5,
                   "previous_count": 13,
                   "delta_vs_previous": -4,
                   "example": {
@@ -13736,10 +13904,10 @@
                 {
                   "theme": "other",
                   "label": "Other feedback",
-                  "count": 5,
-                  "share": 7.5,
+                  "count": 6,
+                  "share": 8.3,
                   "previous_count": 6,
-                  "delta_vs_previous": -1,
+                  "delta_vs_previous": 0,
                   "example": {
                     "rating": 5,
                     "date": "2026-12-01T11:06:35Z",
@@ -14463,6 +14631,26 @@
           "label": "14 Dec–20 Dec 2026",
           "start": "2026-12-14",
           "end": "2026-12-20",
+          "is_partial": false,
+          "review_count": 0,
+          "average_score": null,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "low_star_count": 0,
+          "positive_count": 0,
+          "complaint_themes": [],
+          "positive_themes": []
+        },
+        {
+          "key": "2026-12-21",
+          "label": "21 Dec–27 Dec 2026",
+          "start": "2026-12-21",
+          "end": "2026-12-27",
           "is_partial": true,
           "review_count": 0,
           "average_score": null,
@@ -15406,6 +15594,26 @@
               "label": "14 Dec–20 Dec 2026",
               "start": "2026-12-14",
               "end": "2026-12-20",
+              "is_partial": false,
+              "review_count": 0,
+              "average_score": null,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              },
+              "low_star_count": 0,
+              "positive_count": 0,
+              "complaint_themes": [],
+              "positive_themes": []
+            },
+            {
+              "key": "2026-12-21",
+              "label": "21 Dec–27 Dec 2026",
+              "start": "2026-12-21",
+              "end": "2026-12-27",
               "is_partial": true,
               "review_count": 0,
               "average_score": null,
@@ -20980,6 +21188,26 @@
           "label": "14 Dec–20 Dec 2026",
           "start": "2026-12-14",
           "end": "2026-12-20",
+          "is_partial": false,
+          "review_count": 0,
+          "average_score": null,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "low_star_count": 0,
+          "positive_count": 0,
+          "complaint_themes": [],
+          "positive_themes": []
+        },
+        {
+          "key": "2026-12-21",
+          "label": "21 Dec–27 Dec 2026",
+          "start": "2026-12-21",
+          "end": "2026-12-27",
           "is_partial": true,
           "review_count": 0,
           "average_score": null,
@@ -28519,6 +28747,26 @@
               "label": "14 Dec–20 Dec 2026",
               "start": "2026-12-14",
               "end": "2026-12-20",
+              "is_partial": false,
+              "review_count": 0,
+              "average_score": null,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              },
+              "low_star_count": 0,
+              "positive_count": 0,
+              "complaint_themes": [],
+              "positive_themes": []
+            },
+            {
+              "key": "2026-12-21",
+              "label": "21 Dec–27 Dec 2026",
+              "start": "2026-12-21",
+              "end": "2026-12-27",
               "is_partial": true,
               "review_count": 0,
               "average_score": null,
@@ -34291,6 +34539,26 @@
           "label": "14 Dec–20 Dec 2026",
           "start": "2026-12-14",
           "end": "2026-12-20",
+          "is_partial": false,
+          "review_count": 0,
+          "average_score": null,
+          "stars": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "low_star_count": 0,
+          "positive_count": 0,
+          "complaint_themes": [],
+          "positive_themes": []
+        },
+        {
+          "key": "2026-12-21",
+          "label": "21 Dec–27 Dec 2026",
+          "start": "2026-12-21",
+          "end": "2026-12-27",
           "is_partial": true,
           "review_count": 0,
           "average_score": null,
@@ -38680,6 +38948,26 @@
               "label": "14 Dec–20 Dec 2026",
               "start": "2026-12-14",
               "end": "2026-12-20",
+              "is_partial": false,
+              "review_count": 0,
+              "average_score": null,
+              "stars": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0
+              },
+              "low_star_count": 0,
+              "positive_count": 0,
+              "complaint_themes": [],
+              "positive_themes": []
+            },
+            {
+              "key": "2026-12-21",
+              "label": "21 Dec–27 Dec 2026",
+              "start": "2026-12-21",
+              "end": "2026-12-27",
               "is_partial": true,
               "review_count": 0,
               "average_score": null,
@@ -39561,12 +39849,12 @@
       "brand": "Little Lifely",
       "platform": "Trustpilot",
       "label": "Little Lifely Trustpilot",
-      "records": 320,
+      "records": 325,
       "first_review_at": "2026-05-18T02:56:25Z",
-      "last_review_at": "2026-12-20T03:05:45Z",
+      "last_review_at": "2026-12-22T06:04:20Z",
       "method": "AU-only derivative of the verified Watchtower review history",
       "limitation": "Only records with a defensible Australian country/state attribution are included; unknown and non-Australian records are excluded.",
-      "region_records": 320,
+      "region_records": 325,
       "region_unavailable_records": 0,
       "region_source": "Public reviewer country supplied by Trustpilot."
     },
