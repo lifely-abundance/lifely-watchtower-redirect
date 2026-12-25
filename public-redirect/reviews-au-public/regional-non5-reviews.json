@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-24T06:02:15+00:00",
+  "generated_at": "2026-12-25T06:01:21+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-24",
+    "through": "2026-12-25",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -18,9 +18,9 @@
       "Reviewer country is source-provided and is not order destination.",
       "Records without a source-provided Australian country are excluded."
     ],
-    "latest_non5_review": "2026-12-23",
+    "latest_non5_review": "2026-12-25",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-24T06:02:15Z"
+    "source_checked_at": "2026-12-25T06:01:20Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,21 +44,21 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 168,
+    "reviews": 169,
     "ratings": {
-      "1": 73,
+      "1": 74,
       "2": 21,
       "3": 23,
       "4": 51
     },
     "profiles": {
-      "lifely.com.au": 132,
+      "lifely.com.au": 133,
       "littlelifely.com": 36
     },
     "categories": {
       "assembly_instructions_hardware": 8,
       "comfort_design_fit_usability": 26,
-      "courier_tracking_delivery_handling": 31,
+      "courier_tracking_delivery_handling": 32,
       "customer_service_communication": 10,
       "damaged_on_arrival": 4,
       "delivery_delay_preorder_stock": 27,
@@ -71,6 +71,19 @@
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "lifely.com.au",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-25",
+      "rating": 1,
+      "category": "courier_tracking_delivery_handling",
+      "delivery_related": true,
+      "title": "Your company missed my initial order",
+      "excerpt": "Your company missed my initial order, after carefully watching the tracking it took me 10’days to realise my order was not even ordered. Once the order was finally submitted it went through further delays, after multiple complaints and emails and contact with the courier company, part packages arrived. 5-6 weeks on and I am still waiting on 2 more boxes to complete the install of the 2nd bed. I will be leaving a very",
+      "url": "https://www.trustpilot.com/reviews/6b2dbb1c255ac6138823af00"
+    },
     {
       "region": "AU",
       "profile": "littlelifely.com",
