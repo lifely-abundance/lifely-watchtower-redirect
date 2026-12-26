@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "analysis_type": "public_au_non5_review_analysis",
-  "generated_at": "2026-12-25T06:01:21+00:00",
+  "generated_at": "2026-12-26T06:02:15+00:00",
   "coverage": {
     "from": "2026-01-02",
-    "through": "2026-12-25",
+    "through": "2026-12-26",
     "partial_month": "2026-12",
     "profiles": [
       "lifely.com.au",
@@ -20,7 +20,7 @@
     ],
     "latest_non5_review": "2026-12-25",
     "partial_period": "2026-12",
-    "source_checked_at": "2026-12-25T06:01:20Z"
+    "source_checked_at": "2026-12-26T06:02:15Z"
   },
   "category_labels": {
     "delivery_delay_preorder_stock": "Delivery delay / preorder / stock promise",
@@ -44,21 +44,21 @@
     "wrong_missing_incomplete_order"
   ],
   "totals": {
-    "reviews": 169,
+    "reviews": 170,
     "ratings": {
       "1": 74,
-      "2": 21,
+      "2": 22,
       "3": 23,
       "4": 51
     },
     "profiles": {
-      "lifely.com.au": 133,
+      "lifely.com.au": 134,
       "littlelifely.com": 36
     },
     "categories": {
       "assembly_instructions_hardware": 8,
       "comfort_design_fit_usability": 26,
-      "courier_tracking_delivery_handling": 32,
+      "courier_tracking_delivery_handling": 33,
       "customer_service_communication": 10,
       "damaged_on_arrival": 4,
       "delivery_delay_preorder_stock": 27,
@@ -71,6 +71,19 @@
     }
   },
   "records": [
+    {
+      "region": "AU",
+      "profile": "lifely.com.au",
+      "month": "2026-12",
+      "quarter": "Q4 MTD",
+      "published_date": "2026-12-25",
+      "rating": 2,
+      "category": "courier_tracking_delivery_handling",
+      "delivery_related": true,
+      "title": "No viable tracking/poor packaging=broken parts",
+      "excerpt": "To start with the email that was sent for tracking didnt redirect to any viable tracking service just a domain of htt p://none Then once it had finally arrived the adjuster handle was pertruding from the box and had inturn snapped a portion of it off. Poor packaging rendered broken parts.",
+      "url": "https://www.trustpilot.com/reviews/6b2e3c410554af40c2378eb9"
+    },
     {
       "region": "AU",
       "profile": "lifely.com.au",
